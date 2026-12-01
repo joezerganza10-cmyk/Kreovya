@@ -1,11 +1,18 @@
 /* ============================================================
    KREOVYA — moteur de la page d'accueil v2 (nouvelle direction artistique)
-   Même logique métier que app.js (endpoint Formspree, données, analytics),
+   Même logique métier que app.js (Netlify Forms, données, analytics),
    adaptée aux nouvelles classes. N'affecte aucune autre page.
    ============================================================ */
 
 const REDUCED_V2 = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-const FORMSPREE_ENDPOINT_V2 = 'https://formspree.io/f/mnpqqykg';
+
+function submitToNetlifyV2(formName, data){
+  return fetch('/', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+    body: new URLSearchParams({ 'form-name': formName, ...data }).toString(),
+  });
+}
 
 function initMobileMenuV2(){
   const burger = document.querySelector('.burger-v2');
@@ -97,12 +104,8 @@ function initStarterV2(){
       btn.innerHTML = '<span>Envoi…</span>';
 
       try {
-        const res = await fetch(FORMSPREE_ENDPOINT_V2, {
-          method: 'POST',
-          headers: { 'Accept': 'application/json' },
-          body: JSON.stringify({ _subject: 'KREOVYA — Nouvelle demande de projet', ...answers }),
-        });
-        if (!res.ok) throw new Error('Formspree error');
+        const res = await submitToNetlifyV2('devis', answers);
+        if (!res.ok) throw new Error('Netlify Forms error');
         trackEventV2('form_submit', answers);
         goTo(steps.length - 1);
       } catch (err) {

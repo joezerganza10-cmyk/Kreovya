@@ -4,7 +4,14 @@
 
 const REDUCED = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const TOUCH = window.matchMedia('(hover:none), (pointer:coarse)').matches;
-const FORMSPREE_ENDPOINT = 'https://formspree.io/f/mnpqqykg';
+
+function submitToNetlify(formName, data){
+  return fetch('/', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+    body: new URLSearchParams({ 'form-name': formName, ...data }).toString(),
+  });
+}
 
 /* ---------------- Smooth scroll (Lenis) ---------------- */
 let lenis = null;
@@ -354,12 +361,8 @@ function initStarter(){
       btn.innerHTML = '<span>Envoi…</span>';
 
       try {
-        const res = await fetch(FORMSPREE_ENDPOINT, {
-          method: 'POST',
-          headers: { 'Accept': 'application/json' },
-          body: JSON.stringify({ _subject: 'KREOVYA — Nouvelle demande de projet', ...answers }),
-        });
-        if (!res.ok) throw new Error('Formspree error');
+        const res = await submitToNetlify('devis', answers);
+        if (!res.ok) throw new Error('Netlify Forms error');
         trackEvent('form_submit', answers);
         goTo(steps.length - 1);
       } catch (err) {
@@ -451,12 +454,9 @@ function initContactForm(){
     if (submitBtn) { submitBtn.disabled = true; submitBtn.innerHTML = '<span>Envoi…</span>'; }
 
     try {
-      const res = await fetch(FORMSPREE_ENDPOINT, {
-        method: 'POST',
-        headers: { 'Accept': 'application/json' },
-        body: new FormData(form),
-      });
-      if (!res.ok) throw new Error('Formspree error');
+      const data = Object.fromEntries(new FormData(form).entries());
+      const res = await submitToNetlify('contact', data);
+      if (!res.ok) throw new Error('Netlify Forms error');
       form.reset();
       form.hidden = true;
       const confirmMsg = document.createElement('p');

@@ -389,6 +389,20 @@
   </div>
 </div>
 
+<!-- Formulaire caché, requis pour que Netlify détecte et enregistre "devis" au moment du build -->
+<form name="devis" data-netlify="true" netlify-honeypot="bot-field" hidden>
+  <input type="hidden" name="form-name" value="devis">
+  <p hidden><label>Ne pas remplir : <input name="bot-field"></label></p>
+  <input type="text" name="service">
+  <textarea name="details"></textarea>
+  <input type="text" name="objectif">
+  <input type="text" name="delai">
+  <input type="text" name="nom">
+  <input type="text" name="entreprise">
+  <input type="email" name="email">
+  <input type="tel" name="telephone">
+</form>
+
 <script src="/app-v2.js"></script>
 </body>
 </html>

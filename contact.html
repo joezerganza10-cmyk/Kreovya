@@ -75,7 +75,9 @@
       <a href="/demarrer-projet.html" data-open-starter>⚡ Démarrer mon projet</a>
     </div>
 
-    <form id="contactForm">
+    <form id="contactForm" name="contact" data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="contact">
+      <p hidden><label>Ne pas remplir : <input name="bot-field"></label></p>
       <div class="form-grid">
         <div><label for="c-nom">Nom</label><input id="c-nom" name="nom" type="text" required></div>
         <div><label for="c-email">Courriel</label><input id="c-email" name="email" type="email" required></div>
