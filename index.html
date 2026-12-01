@@ -13,8 +13,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="logo-icon.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles-v2.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -53,81 +53,66 @@
 </head>
 <body>
 
-<noscript><style>.reveal,.reveal-scale,.stagger>*,.biz-flow{opacity:1!important;transform:none!important}.intro{display:none}</style></noscript>
-
-<!-- INTRO CINÉMATIQUE -->
-<div class="intro" id="intro">
-  <canvas></canvas>
-  <div class="intro-wordmark">
-    <img src="logo-full.webp" alt="KREOVYA" width="1077" height="899">
-  </div>
-  <button class="intro-skip" id="introSkip">Passer</button>
-</div>
+<noscript><style>.reveal,.reveal-scale>*{opacity:1!important;transform:none!important}</style></noscript>
 
 <!-- HEADER -->
-<header class="site-header">
-  <a class="brand-mark" href="/index.html"><img src="logo-nav.webp" alt="KREOVYA" width="1077" height="814"></a>
-  <nav class="nav-links">
-    <a href="/index.html" class="is-active">Accueil</a>
-    <span class="nav-services" style="position:relative">
-      <a href="/services.html">Services</a>
-      <div class="services-mega">
-        <a href="/services/sites-internet.html"><span class="num">01</span><span class="name">Création de sites internet</span><span class="desc">Vitrines, e-commerce, expériences immersives</span></a>
-        <a href="/services/logo-identite-visuelle.html"><span class="num">02</span><span class="name">Logo &amp; identité visuelle</span><span class="desc">Logo, couleurs, typographie, univers visuel</span></a>
-        <a href="/services/impression-personnalisation.html"><span class="num">03</span><span class="name">Impression &amp; personnalisation</span><span class="desc">Vêtements, cartes, affiches, supports promo</span></a>
-        <a href="/services/accompagnement-entrepreneurial.html"><span class="num">04</span><span class="name">Accompagnement entrepreneurial</span><span class="desc">Positionnement, stratégie, présence digitale</span></a>
-      </div>
-    </span>
-    <a href="/a-propos.html">À propos</a>
-    <a href="/contact.html">Contact</a>
-  </nav>
-  <div class="nav-cta">
-    <button class="btn" data-open-starter data-track="start_project" data-track-label="header"><span>Démarrer un projet</span><span class="sheen"></span></button>
-    <button class="nav-burger" aria-label="Menu"><span></span><span></span><span></span></button>
+<header class="header-v2">
+  <div class="wrap">
+    <a class="brand-v2" href="/index.html">KREOVYA<span class="dot">.</span></a>
+    <nav class="nav-v2">
+      <a href="/index.html">Accueil</a>
+      <span class="nav-v2-services">
+        <a href="/services.html">Expertises</a>
+        <div class="mega-v2">
+          <a href="/services/sites-internet.html"><span class="name">Création de sites internet</span><span class="desc">Vitrines, e-commerce, expériences immersives</span></a>
+          <a href="/services/logo-identite-visuelle.html"><span class="name">Logo &amp; identité visuelle</span><span class="desc">Logo, couleurs, typographie, univers visuel</span></a>
+          <a href="/services/impression-personnalisation.html"><span class="name">Impression &amp; personnalisation</span><span class="desc">Vêtements, cartes, affiches, supports promo</span></a>
+          <a href="/services/accompagnement-entrepreneurial.html"><span class="name">Accompagnement entrepreneurial</span><span class="desc">Positionnement, stratégie, présence digitale</span></a>
+        </div>
+      </span>
+      <a href="/index.html#portfolio">Réalisations</a>
+      <a href="/a-propos.html">À propos</a>
+      <a href="/contact.html">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="btn-lime" data-open-starter data-track="start_project" data-track-label="header">Devis gratuit</button>
+      <button class="burger-v2" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
   </div>
 </header>
 
-<div class="mobile-menu">
-  <button class="close-btn">Fermer ✕</button>
+<div class="mobile-menu-v2">
+  <span class="close-v2">Fermer ✕</span>
   <a href="/index.html">Accueil</a>
-  <a href="/services.html">Services</a>
+  <a href="/services.html">Expertises</a>
+  <a href="/index.html#portfolio">Réalisations</a>
   <a href="/a-propos.html">À propos</a>
   <a href="/contact.html">Contact</a>
-  <button data-open-starter style="font-family:'Unbounded',sans-serif;font-size:26px;color:var(--cyan)">Démarrer un projet</button>
 </div>
 
 <main>
 
 <!-- HERO -->
-<section class="hero">
-  <div class="hero-canvas" id="heroScene" aria-hidden="true"></div>
-  <div class="wrap hero-content">
-    <span class="eyebrow eyebrow-line reveal">KREOVYA — Studio créatif</span>
-    <h1 class="reveal">VOTRE IDÉE MÉRITE<br>PLUS QU'UNE <span class="grad-text">SIMPLE PRÉSENCE</span>.</h1>
-    <p class="sub reveal">Nous transformons les idées en marques, expériences digitales et solutions capables de créer un véritable impact.</p>
-    <div class="hero-ctas reveal">
-      <button class="btn" data-open-starter data-track="start_project" data-track-label="hero"><span>Démarrer mon projet</span><span class="sheen"></span></button>
-      <a class="btn-outline" href="/services.html">Découvrir nos services</a>
-    </div>
-  </div>
-  <div class="hero-scroll-cue"><span class="line"></span><span>Faites défiler</span></div>
-</section>
-
-<!-- PARCOURS : DE L'IDÉE À L'IMPACT -->
-<section class="journey">
-  <div class="journey-pin">
-    <div class="journey-stage">
-      <canvas class="journey-canvas" aria-hidden="true"></canvas>
-      <div class="journey-copy">
-        <div class="journey-step is-active" data-step="0"><span class="step-num">01</span><h2>IDÉE</h2></div>
-        <div class="journey-step" data-step="1"><span class="step-num">02</span><h2>STRATÉGIE</h2></div>
-        <div class="journey-step" data-step="2"><span class="step-num">03</span><h2>IDENTITÉ</h2></div>
-        <div class="journey-step" data-step="3"><span class="step-num">04</span><h2>CRÉATION</h2></div>
-        <div class="journey-step" data-step="4"><span class="step-num">05</span><h2>LANCEMENT</h2></div>
-        <div class="journey-step" data-step="5"><span class="step-num">06</span><h2>IMPACT</h2></div>
+<section class="hero-v2">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow reveal">Agence web &amp; marketing digital</span>
+      <h1 class="reveal">Nous créons des sites internet qui transforment vos visiteurs en <span class="lime">clients.</span></h1>
+      <p class="lede reveal">Design, stratégie et marketing pour propulser votre entreprise.</p>
+      <div class="hero-ctas-v2 reveal">
+        <button class="btn-lime" data-open-starter data-track="start_project" data-track-label="hero">Obtenir un devis gratuit</button>
+        <a class="btn-ghost" href="/index.html#portfolio">Voir nos réalisations</a>
       </div>
-      <div class="journey-progress">
-        <span class="is-active"></span><span></span><span></span><span></span><span></span><span></span>
+      <p class="hero-geo reveal">Sherbrooke <span class="sep">·</span> Estrie <span class="sep">·</span> Québec</p>
+    </div>
+    <div class="hero-visual reveal">
+      <div class="device-glow" aria-hidden="true"></div>
+      <div class="device-laptop">
+        <div class="screen"><img src="/portfolio/centre-des-nations.webp" alt="Site internet du Centre Des Nations, réalisé par KREOVYA" width="1600" height="760" loading="eager"></div>
+        <div class="base"></div>
+      </div>
+      <div class="device-phone">
+        <img src="/portfolio/mock-phone-salle906.webp" alt="Version mobile du site Salle 906 Galt Est, réalisé par KREOVYA" width="390" height="780" loading="eager">
       </div>
     </div>
   </div>
@@ -138,145 +123,179 @@
   <div class="wrap">
     <div class="section-head reveal">
       <span class="eyebrow eyebrow-line">Nos expertises</span>
-      <h2>Un projet. Un partenaire.<br>Plusieurs solutions.</h2>
+      <h2>Tout ce dont vous avez besoin pour grandir.</h2>
     </div>
-  </div>
-  <div class="wrap">
-    <div class="expertise-grid reveal-scale">
-      <a class="expertise-card cursor-hover" href="/services/sites-internet.html">
-        <span class="num">01 / Digital</span>
-        <h3>Création de sites internet</h3>
-        <p>Des sites modernes, performants et immersifs conçus pour transformer votre présence digitale en véritable expérience de marque.</p>
+    <div class="expertise-grid-v2 reveal-scale">
+      <a class="card-v2" href="/services/sites-internet.html">
+        <div class="icon-v2" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M8 21h8M12 17v4"/></svg>
+        </div>
+        <h3>Création de sites web</h3>
+        <p>Des sites modernes, performants et pensés pour convertir vos visiteurs en clients.</p>
       </a>
-      <a class="expertise-card cursor-hover" href="/services/logo-identite-visuelle.html">
-        <span class="num">02 / Branding</span>
-        <h3>Logo &amp; identité visuelle</h3>
-        <p>Des identités distinctives et personnalisées qui donnent à votre entreprise une image professionnelle, cohérente et mémorable.</p>
+      <a class="card-v2" href="/index.html#expertises">
+        <div class="icon-v2" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11l18-8-8 18-2-8-8-2z"/></svg>
+        </div>
+        <h3>Marketing digital</h3>
+        <p>Des stratégies ciblées pour développer votre visibilité et votre acquisition de clients.</p>
       </a>
-      <a class="expertise-card cursor-hover" href="/services/impression-personnalisation.html">
-        <span class="num">03 / Print</span>
-        <h3>Impression &amp; personnalisation</h3>
-        <p>Votre identité prend vie au-delà de l'écran grâce à des supports physiques et promotionnels personnalisés à votre image.</p>
+      <a class="card-v2" href="/index.html#expertises">
+        <div class="icon-v2" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+        </div>
+        <h3>Référencement SEO</h3>
+        <p>Une visibilité durable sur Google, construite sur des bases techniques solides.</p>
       </a>
-      <a class="expertise-card cursor-hover" href="/services/accompagnement-entrepreneurial.html">
-        <span class="num">04 / Business</span>
-        <h3>Accompagnement entrepreneurial</h3>
-        <p>De l'idée à la structuration, nous accompagnons les entrepreneurs dans le développement d'une entreprise plus claire, professionnelle et prête à évoluer.</p>
+      <a class="card-v2" href="/services/logo-identite-visuelle.html">
+        <div class="icon-v2" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 010 18"/></svg>
+        </div>
+        <h3>Identité visuelle</h3>
+        <p>Un univers de marque distinctif et cohérent : logo, couleurs, typographie.</p>
       </a>
     </div>
   </div>
 </section>
 
-<!-- POURQUOI KREOVYA -->
-<section class="section" style="background:var(--obsidienne)">
+<!-- PORTFOLIO -->
+<section class="section" id="portfolio" style="background:var(--bg-nuit)">
   <div class="wrap">
     <div class="section-head reveal">
-      <span class="eyebrow eyebrow-line">Pourquoi Kreovya</span>
-      <h2>Plus qu'une agence.<br>Un partenaire pour votre vision.</h2>
+      <span class="eyebrow eyebrow-line">Portfolio</span>
+      <h2>Notre travail parle pour nous.</h2>
     </div>
-    <div class="why-grid reveal-scale">
-      <div class="why-card"><div class="glyph"></div><h3>Sur mesure</h3><p>Chaque projet commence par votre vision, jamais par un gabarit.</p></div>
-      <div class="why-card"><div class="glyph"></div><h3>Créativité</h3><p>Nous cherchons des solutions distinctives plutôt que génériques.</p></div>
-      <div class="why-card"><div class="glyph"></div><h3>Technologie</h3><p>Des outils numériques modernes au service d'expériences plus fortes.</p></div>
-      <div class="why-card"><div class="glyph"></div><h3>Accompagnement</h3><p>Nous restons concentrés sur l'entrepreneur, pas seulement le livrable.</p></div>
+    <div class="portfolio-grid-v2 reveal-scale">
+      <a class="portfolio-card-v2 cursor-hover" href="https://centredesnations.ca/" target="_blank" rel="noopener">
+        <div class="shot"><img src="/portfolio/centre-des-nations.webp" alt="Site internet du Centre Des Nations" width="1600" height="760" loading="lazy"></div>
+        <div class="info">
+          <span class="tag">Site internet — en ligne</span>
+          <h3>Centre Des Nations</h3>
+          <p>Site vitrine complet pour un centre communautaire à Sherbrooke, avec campagne de financement intégrée.</p>
+        </div>
+      </a>
+      <a class="portfolio-card-v2 cursor-hover" href="https://salle906galtest.ca/" target="_blank" rel="noopener">
+        <div class="shot"><img src="/portfolio/salle-906-galt-est.webp" alt="Site internet de Salle 906 Galt Est" width="1600" height="760" loading="lazy"></div>
+        <div class="info">
+          <span class="tag">Site internet — en ligne</span>
+          <h3>Salle 906 Galt Est</h3>
+          <p>Plateforme de réservation pour trois salles événementielles à Sherbrooke.</p>
+        </div>
+      </a>
+      <a class="portfolio-card-v2 cursor-hover" href="https://906receptions.ca/" target="_blank" rel="noopener">
+        <div class="shot"><img src="/portfolio/906-receptions.webp" alt="Site internet de 906 Réceptions" width="1600" height="760" loading="lazy"></div>
+        <div class="info">
+          <span class="tag">Site internet — en ligne</span>
+          <h3>906 Réceptions</h3>
+          <p>Catalogue de location d'équipement et de décoration événementielle.</p>
+        </div>
+      </a>
+    </div>
+    <div class="portfolio-cta reveal">
+      <a class="btn-ghost" href="/index.html#portfolio">Voir toutes nos réalisations</a>
     </div>
   </div>
 </section>
 
-<!-- ACCOMPAGNEMENT ENTREPRENEURIAL -->
+<!-- NOTRE PROCESSUS -->
 <section class="section">
   <div class="wrap">
     <div class="section-head reveal">
-      <span class="eyebrow eyebrow-line">Accompagnement entrepreneurial</span>
-      <h2>Une trajectoire claire, du concept à la croissance</h2>
+      <span class="eyebrow eyebrow-line">Notre processus</span>
+      <h2>De votre idée à vos résultats.</h2>
     </div>
-    <div class="biz-flow">
-      <div class="biz-node"><span class="dot"></span><span>Idée</span></div>
-      <div class="biz-connector"></div>
-      <div class="biz-node"><span class="dot"></span><span>Positionnement</span></div>
-      <div class="biz-connector"></div>
-      <div class="biz-node"><span class="dot"></span><span>Identité</span></div>
-      <div class="biz-connector"></div>
-      <div class="biz-node"><span class="dot"></span><span>Présence</span></div>
-      <div class="biz-connector"></div>
-      <div class="biz-node"><span class="dot"></span><span>Acquisition</span></div>
-      <div class="biz-connector"></div>
-      <div class="biz-node"><span class="dot"></span><span>Croissance</span></div>
+    <div class="process-row-v2 reveal-scale">
+      <div class="process-step-v2">
+        <span class="pnum">01</span>
+        <h3>Consultation</h3>
+        <p>Nous écoutons votre vision, vos objectifs et les réalités de votre entreprise.</p>
+      </div>
+      <div class="process-step-v2">
+        <span class="pnum">02</span>
+        <h3>Stratégie</h3>
+        <p>Nous définissons une direction claire : positionnement, structure, priorités.</p>
+      </div>
+      <div class="process-step-v2">
+        <span class="pnum">03</span>
+        <h3>Création</h3>
+        <p>Nous concevons et développons votre site ou votre identité visuelle.</p>
+      </div>
+      <div class="process-step-v2">
+        <span class="pnum">04</span>
+        <h3>Lancement</h3>
+        <p>Nous mettons votre projet en ligne et vous accompagnons dans la suite.</p>
+      </div>
     </div>
   </div>
 </section>
 
 <!-- TÉMOIGNAGES -->
-<section class="section" style="background:var(--obsidienne)">
+<section class="section" style="background:var(--bg-nuit)">
   <div class="wrap">
     <div class="section-head reveal">
       <span class="eyebrow eyebrow-line">Ce que l'on en dit</span>
       <h2>Ce que nos clients en pensent</h2>
     </div>
-    <div class="testi-carousel-v2 reveal-scale">
-      <button class="testi-nav-btn prev cursor-hover" aria-label="Témoignages précédents">←</button>
-      <div class="testi-viewport" id="testiViewport">
-        <div class="testi-track-v2">
-          <div class="testi-card-v2">
-            <div class="stars">★★★★★</div>
-            <p>« Très beau travail ! »</p>
-            <div class="testi-person"><div class="avatar">SS</div><span>Sandrine S.</span></div>
-          </div>
-          <div class="testi-card-v2">
-            <div class="stars">★★★★★</div>
-            <p>« Le travail est excellent et rapide ! »</p>
-            <div class="testi-person"><div class="avatar">CP</div><span>Christine P.</span></div>
-          </div>
-          <div class="testi-card-v2">
-            <div class="stars">★★★★★</div>
-            <p>« Je recommande fortement ce service ! »</p>
-            <div class="testi-person"><div class="avatar">J</div><span>Johanna</span></div>
-          </div>
-          <div class="testi-card-v2">
-            <div class="stars">★★★★★</div>
-            <p>« Le travail est vraiment extraordinaire, merci beaucoup ! »</p>
-            <div class="testi-person"><div class="avatar">SC</div><span>Sabine C.</span></div>
-          </div>
-          <div class="testi-card-v2">
-            <div class="stars">★★★★★</div>
-            <p>« Wow, je suis vraiment étonnée de la rapidité et de l'excellence du travail ! »</p>
-            <div class="testi-person"><div class="avatar">DM</div><span>Deborah M.</span></div>
-          </div>
+    <div class="testi-wrap-v2 reveal-scale">
+      <div class="testi-track-v2">
+        <div class="testi-card-v2">
+          <div class="stars">★★★★★</div>
+          <p>« Très beau travail ! »</p>
+          <div class="testi-person"><div class="avatar">SS</div><span>Sandrine S.</span></div>
+        </div>
+        <div class="testi-card-v2">
+          <div class="stars">★★★★★</div>
+          <p>« Le travail est excellent et rapide ! »</p>
+          <div class="testi-person"><div class="avatar">CP</div><span>Christine P.</span></div>
+        </div>
+        <div class="testi-card-v2">
+          <div class="stars">★★★★★</div>
+          <p>« Je recommande fortement ce service ! »</p>
+          <div class="testi-person"><div class="avatar">J</div><span>Johanna</span></div>
+        </div>
+        <div class="testi-card-v2">
+          <div class="stars">★★★★★</div>
+          <p>« Le travail est vraiment extraordinaire, merci beaucoup ! »</p>
+          <div class="testi-person"><div class="avatar">SC</div><span>Sabine C.</span></div>
+        </div>
+        <div class="testi-card-v2">
+          <div class="stars">★★★★★</div>
+          <p>« Wow, je suis vraiment étonnée de la rapidité et de l'excellence du travail ! »</p>
+          <div class="testi-person"><div class="avatar">DM</div><span>Deborah M.</span></div>
         </div>
       </div>
-      <button class="testi-nav-btn next cursor-hover" aria-label="Témoignages suivants">→</button>
+      <div class="testi-nav-v2">
+        <button class="prev cursor-hover" aria-label="Témoignages précédents">←</button>
+        <button class="next cursor-hover" aria-label="Témoignages suivants">→</button>
+      </div>
     </div>
   </div>
 </section>
 
 <!-- CTA FINAL -->
-<section class="final-cta" id="ctaFinal">
-  <div class="glow"></div>
+<section class="cta-lime">
   <div class="wrap">
-    <span class="eyebrow eyebrow-line reveal" style="display:inline-flex;margin-bottom:24px">Prêt à commencer</span>
-    <h2 class="reveal">ET SI VOTRE PROCHAINE<br>GRANDE IDÉE COMMENÇAIT ICI ?</h2>
-    <p class="lede reveal" style="margin-left:auto;margin-right:auto;text-align:center">Parlez-nous de votre projet. Nous vous aiderons à transformer votre vision en quelque chose de concret.</p>
-    <div class="hero-ctas reveal">
-      <button class="btn" data-open-starter data-track="start_project" data-track-label="final_cta"><span>Démarrer mon projet</span><span class="sheen"></span></button>
-      <a class="btn-outline" href="/contact.html">Nous contacter</a>
-    </div>
+    <h2 class="reveal">Prêt à faire grandir votre entreprise ?</h2>
+    <p class="lede reveal">Discutons ensemble de vos ambitions.</p>
+    <button class="btn-dark reveal" data-open-starter data-track="start_project" data-track-label="final_cta">Réserver ma consultation gratuite</button>
   </div>
 </section>
 
 </main>
 
 <!-- FOOTER -->
-<footer class="site-footer">
+<footer class="footer-v2">
   <div class="wrap">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <img src="logo-nav.webp" alt="KREOVYA" width="1077" height="814">
+    <div class="footer-grid-v2">
+      <div class="footer-brand-v2">
+        <a class="brand-v2" href="/index.html">KREOVYA<span class="dot">.</span></a>
         <p>De l'idée à l'impact. Sites internet, identité visuelle, impression et accompagnement entrepreneurial.</p>
       </div>
       <div>
         <h5>Navigation</h5>
         <a href="/index.html">Accueil</a>
-        <a href="/services.html">Services</a>
+        <a href="/services.html">Expertises</a>
+        <a href="/index.html#portfolio">Réalisations</a>
         <a href="/a-propos.html">À propos</a>
         <a href="/contact.html">Contact</a>
       </div>
@@ -286,7 +305,6 @@
         <a href="/services/logo-identite-visuelle.html">Logo &amp; identité</a>
         <a href="/services/impression-personnalisation.html">Impression</a>
         <a href="/services/accompagnement-entrepreneurial.html">Accompagnement</a>
-        <a href="/creation-site-internet-sherbrooke.html">Sites internet à Sherbrooke</a>
       </div>
       <div>
         <h5>Contact</h5>
@@ -294,72 +312,59 @@
         <a href="/demarrer-projet.html" data-open-starter>Démarrer un projet</a>
       </div>
     </div>
-    <div class="footer-bottom">
+    <div class="footer-bottom-v2">
       <span>© 2026 KREOVYA. Tous droits réservés.</span>
       <span>De l'idée à l'impact.</span>
     </div>
-    <div class="footer-word">KREOVYA</div>
   </div>
 </footer>
 
-<!-- MODAL DÉMARRER MON PROJET -->
-<div class="starter" id="starter">
-  <div class="starter-backdrop"></div>
-  <div class="starter-panel">
-    <button class="starter-close">Fermer ✕</button>
-    <div class="starter-progress">
-      <span class="is-active"></span><span></span><span></span><span></span><span></span><span></span>
+<!-- MODAL DEVIS GRATUIT -->
+<div class="starter-v2" id="starterV2">
+  <div class="starter-v2-backdrop"></div>
+  <div class="starter-v2-panel">
+    <button class="starter-v2-close">Fermer ✕</button>
+    <div class="starter-v2-progress">
+      <span class="is-active"></span><span></span><span></span><span></span><span></span>
     </div>
 
-    <div class="starter-step is-active" data-field="service">
+    <div class="starter-v2-step is-active" data-field="service">
       <h3>Que souhaitez-vous créer ?</h3>
-      <div class="starter-options">
-        <button class="starter-option" data-value="Création de site internet"><span>Création de site internet</span><span class="arrow">→</span></button>
-        <button class="starter-option" data-value="Logo & identité visuelle"><span>Logo &amp; identité visuelle</span><span class="arrow">→</span></button>
-        <button class="starter-option" data-value="Impression & personnalisation"><span>Impression &amp; personnalisation</span><span class="arrow">→</span></button>
-        <button class="starter-option" data-value="Accompagnement entrepreneurial"><span>Accompagnement entrepreneurial</span><span class="arrow">→</span></button>
-        <button class="starter-option" data-value="Plusieurs services"><span>Plusieurs services</span><span class="arrow">→</span></button>
+      <div class="starter-v2-options">
+        <button class="starter-v2-option" data-value="Création de site internet"><span>Création de site internet</span><span>→</span></button>
+        <button class="starter-v2-option" data-value="Logo & identité visuelle"><span>Logo &amp; identité visuelle</span><span>→</span></button>
+        <button class="starter-v2-option" data-value="Marketing digital / SEO"><span>Marketing digital / SEO</span><span>→</span></button>
+        <button class="starter-v2-option" data-value="Plusieurs services"><span>Plusieurs services</span><span>→</span></button>
       </div>
     </div>
 
-    <div class="starter-step" data-field="details">
+    <div class="starter-v2-step" data-field="details">
       <h3>Parlez-nous de votre projet.</h3>
-      <div class="starter-field"><textarea name="details" placeholder="Décrivez votre projet en quelques mots..."></textarea></div>
-      <div class="starter-nav"><span></span><button class="btn-outline" data-next>Continuer</button></div>
+      <div class="starter-v2-field"><textarea name="details" placeholder="Décrivez votre projet en quelques mots..."></textarea></div>
+      <div class="starter-v2-nav"><span></span><button class="btn-ghost" data-next>Continuer</button></div>
     </div>
 
-    <div class="starter-step" data-field="objectif">
-      <h3>Quel est votre objectif principal ?</h3>
-      <div class="starter-options">
-        <button class="starter-option" data-value="Lancer une nouvelle marque"><span>Lancer une nouvelle marque</span><span class="arrow">→</span></button>
-        <button class="starter-option" data-value="Moderniser mon image"><span>Moderniser mon image actuelle</span><span class="arrow">→</span></button>
-        <button class="starter-option" data-value="Augmenter ma visibilité"><span>Augmenter ma visibilité</span><span class="arrow">→</span></button>
-        <button class="starter-option" data-value="Structurer mon entreprise"><span>Structurer mon entreprise</span><span class="arrow">→</span></button>
-      </div>
-    </div>
-
-    <div class="starter-step" data-field="delai">
+    <div class="starter-v2-step" data-field="delai">
       <h3>Quand souhaitez-vous commencer ?</h3>
-      <div class="starter-options">
-        <button class="starter-option" data-value="Le plus tôt possible"><span>Le plus tôt possible</span><span class="arrow">→</span></button>
-        <button class="starter-option" data-value="Dans le mois"><span>Dans le mois</span><span class="arrow">→</span></button>
-        <button class="starter-option" data-value="Dans les 3 mois"><span>Dans les 3 mois</span><span class="arrow">→</span></button>
-        <button class="starter-option" data-value="J'explore encore"><span>J'explore encore mes options</span><span class="arrow">→</span></button>
+      <div class="starter-v2-options">
+        <button class="starter-v2-option" data-value="Le plus tôt possible"><span>Le plus tôt possible</span><span>→</span></button>
+        <button class="starter-v2-option" data-value="Dans le mois"><span>Dans le mois</span><span>→</span></button>
+        <button class="starter-v2-option" data-value="Dans les 3 mois"><span>Dans les 3 mois</span><span>→</span></button>
+        <button class="starter-v2-option" data-value="J'explore encore"><span>J'explore encore mes options</span><span>→</span></button>
       </div>
     </div>
 
-    <div class="starter-step" data-field="contact">
+    <div class="starter-v2-step" data-field="contact">
       <h3>Vos coordonnées.</h3>
-      <div class="starter-field"><label>Nom</label><input type="text" name="nom"></div>
-      <div class="starter-field"><label>Entreprise</label><input type="text" name="entreprise"></div>
-      <div class="starter-field"><label>Courriel</label><input type="email" name="email"></div>
-      <div class="starter-field"><label>Téléphone</label><input type="tel" name="telephone"></div>
-      <div class="starter-nav"><button class="starter-back" data-back>← Retour</button><button class="btn" data-submit><span>Envoyer</span></button></div>
+      <div class="starter-v2-field"><label>Nom</label><input type="text" name="nom"></div>
+      <div class="starter-v2-field"><label>Entreprise</label><input type="text" name="entreprise"></div>
+      <div class="starter-v2-field"><label>Courriel</label><input type="email" name="email"></div>
+      <div class="starter-v2-field"><label>Téléphone</label><input type="tel" name="telephone"></div>
+      <div class="starter-v2-nav"><button class="starter-v2-back" data-back>← Retour</button><button class="btn-lime" data-submit><span>Envoyer</span></button></div>
     </div>
 
-    <div class="starter-step" data-field="confirmation">
-      <div class="starter-confirm">
-        <div class="glyph"></div>
+    <div class="starter-v2-step" data-field="confirmation">
+      <div class="starter-v2-confirm">
         <h3>Votre idée commence ici.</h3>
         <p class="lede" style="margin:0 auto">Merci ! Nous avons bien reçu votre demande et vous répondrons très rapidement.</p>
       </div>
@@ -368,11 +373,6 @@
   </div>
 </div>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-<script src="https://unpkg.com/lenis/dist/lenis.min.js"></script>
-<script src="/hero-scene.js"></script>
-<script src="/app.js"></script>
+<script src="/app-v2.js"></script>
 </body>
 </html>
