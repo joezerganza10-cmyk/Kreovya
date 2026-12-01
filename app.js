@@ -4,7 +4,7 @@
 
 const REDUCED = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const TOUCH = window.matchMedia('(hover:none), (pointer:coarse)').matches;
-const FORMSPREE_ENDPOINT = 'https://formspree.io/f/mnpqqykg';
+const FORMSPREE_ENDPOINT = 'https://formspree.io/info@kreovya.com';
 
 /* ---------------- Smooth scroll (Lenis) ---------------- */
 let lenis = null;

@@ -5,7 +5,7 @@
    ============================================================ */
 
 const REDUCED_V2 = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-const FORMSPREE_ENDPOINT_V2 = 'https://formspree.io/f/mnpqqykg';
+const FORMSPREE_ENDPOINT_V2 = 'https://formspree.io/info@kreovya.com';
 
 function initMobileMenuV2(){
   const burger = document.querySelector('.burger-v2');
