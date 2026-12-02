@@ -4,17 +4,21 @@
   "tagline": "De l'idée à l'impact.",
   "businessDescription": "KREOVYA transforme les idées en marques, expériences digitales et solutions capables de créer un véritable impact. Création de sites internet, logo et identité visuelle, impression et personnalisation, accompagnement entrepreneurial.",
   "email": "info@kreovya.com",
-  "phone": null,
+  "phone": "819-678-9242",
+  "phoneE164": "+18196789242",
   "website": "https://kreovya.com",
-  "streetAddress": null,
+  "streetAddress": "906 Galt Est",
   "city": "Sherbrooke",
   "region": "Estrie, Québec",
+  "postalCode": null,
   "country": "CA",
   "areaServed": ["Sherbrooke", "Estrie", "Québec"],
+  "openingHours": null,
   "socialProfiles": [],
   "_notes": [
-    "phone: aucun numéro professionnel fourni — ne pas en inventer un pour les données structurées ou Google Business tant que non confirmé.",
-    "streetAddress: aucune adresse physique publique fournie — KREOVYA n'est pas présenté comme un LocalBusiness avec adresse. Le schema utilisé est ProfessionalService avec areaServed uniquement.",
+    "phone/streetAddress fournis par le client le 2026-12-02 — utilisés tels quels, sans embellissement.",
+    "postalCode: non fourni — laissé vide plutôt que deviné ; à ajouter si fourni plus tard.",
+    "openingHours: le client a explicitement indiqué ne pas vouloir en afficher — ne pas en inventer.",
     "socialProfiles: le lien Instagram générique (https://www.instagram.com) précédemment sur le site n'était pas un vrai profil KREOVYA — retiré. À remplacer par le vrai handle une fois fourni."
   ]
 }
