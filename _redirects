@@ -1,0 +1,16 @@
+# Redirections 301 permanentes : anciennes URLs .html -> URLs propres
+# Préserve le référencement existant (une seule redirection, pas de chaîne).
+# "!" force la redirection même si un fichier existe à ce chemin exact.
+/index.html  /  301!
+/services.html  /services  301!
+/services/sites-internet.html  /services/sites-internet  301!
+/services/marketing-digital.html  /services/marketing-digital  301!
+/services/referencement-seo.html  /services/referencement-seo  301!
+/services/logo-identite-visuelle.html  /services/logo-identite-visuelle  301!
+/services/impression-personnalisation.html  /services/impression-personnalisation  301!
+/services/accompagnement-entrepreneurial.html  /services/accompagnement-entrepreneurial  301!
+/realisations.html  /realisations  301!
+/a-propos.html  /a-propos  301!
+/contact.html  /contact  301!
+/demarrer-projet.html  /demarrer-projet  301!
+/creation-site-internet-sherbrooke.html  /creation-site-internet-sherbrooke  301!

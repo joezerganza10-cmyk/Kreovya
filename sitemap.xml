@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://kreovya.com/index.html</loc><priority>1.0</priority></url>
-  <url><loc>https://kreovya.com/realisations.html</loc><priority>0.8</priority></url>
-  <url><loc>https://kreovya.com/creation-site-internet-sherbrooke.html</loc><priority>0.9</priority></url>
-  <url><loc>https://kreovya.com/services.html</loc><priority>0.8</priority></url>
-  <url><loc>https://kreovya.com/services/sites-internet.html</loc><priority>0.8</priority></url>
-  <url><loc>https://kreovya.com/services/marketing-digital.html</loc><priority>0.7</priority></url>
-  <url><loc>https://kreovya.com/services/referencement-seo.html</loc><priority>0.7</priority></url>
-  <url><loc>https://kreovya.com/services/logo-identite-visuelle.html</loc><priority>0.7</priority></url>
-  <url><loc>https://kreovya.com/services/impression-personnalisation.html</loc><priority>0.7</priority></url>
-  <url><loc>https://kreovya.com/services/accompagnement-entrepreneurial.html</loc><priority>0.7</priority></url>
-  <url><loc>https://kreovya.com/a-propos.html</loc><priority>0.6</priority></url>
-  <url><loc>https://kreovya.com/demarrer-projet.html</loc><priority>0.8</priority></url>
-  <url><loc>https://kreovya.com/contact.html</loc><priority>0.6</priority></url>
+  <url><loc>https://kreovya.com/</loc><priority>1.0</priority></url>
+  <url><loc>https://kreovya.com/realisations</loc><priority>0.8</priority></url>
+  <url><loc>https://kreovya.com/creation-site-internet-sherbrooke</loc><priority>0.9</priority></url>
+  <url><loc>https://kreovya.com/services</loc><priority>0.8</priority></url>
+  <url><loc>https://kreovya.com/services/sites-internet</loc><priority>0.8</priority></url>
+  <url><loc>https://kreovya.com/services/marketing-digital</loc><priority>0.7</priority></url>
+  <url><loc>https://kreovya.com/services/referencement-seo</loc><priority>0.7</priority></url>
+  <url><loc>https://kreovya.com/services/logo-identite-visuelle</loc><priority>0.7</priority></url>
+  <url><loc>https://kreovya.com/services/impression-personnalisation</loc><priority>0.7</priority></url>
+  <url><loc>https://kreovya.com/services/accompagnement-entrepreneurial</loc><priority>0.7</priority></url>
+  <url><loc>https://kreovya.com/a-propos</loc><priority>0.6</priority></url>
+  <url><loc>https://kreovya.com/demarrer-projet</loc><priority>0.8</priority></url>
+  <url><loc>https://kreovya.com/contact</loc><priority>0.6</priority></url>
 </urlset>
