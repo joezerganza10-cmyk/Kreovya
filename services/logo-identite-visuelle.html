@@ -13,8 +13,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/logo-icon.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles-v2.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -41,39 +41,54 @@
 </head>
 <body>
 
-<noscript><style>.reveal,.reveal-scale,.stagger>*,.biz-flow{opacity:1!important;transform:none!important}</style></noscript>
+<noscript><style>.reveal,.reveal-scale>*{opacity:1!important;transform:none!important}</style></noscript>
 
-<header class="site-header">
-  <a class="brand-mark" href="/index.html"><img src="/logo-nav.webp" alt="KREOVYA" width="1077" height="814"></a>
-  <nav class="nav-links">
-    <a href="/index.html">Accueil</a>
-    <a href="/services.html" class="is-active">Services</a>
-    <a href="/a-propos.html">À propos</a>
-    <a href="/contact.html">Contact</a>
-  </nav>
-  <div class="nav-cta">
-    <button class="btn" data-open-starter><span>Démarrer un projet</span><span class="sheen"></span></button>
-    <button class="nav-burger" aria-label="Menu"><span></span><span></span><span></span></button>
+<header class="header-v2">
+  <div class="wrap">
+    <a class="brand-v2" href="/index.html">KREOVYA<span class="dot">.</span></a>
+    <nav class="nav-v2">
+      <a href="/index.html">Accueil</a>
+      <span class="nav-v2-services">
+        <a href="/services.html">Expertises</a>
+        <div class="mega-v2">
+          <a href="/services/sites-internet.html"><span class="name">Création de sites internet</span><span class="desc">Vitrines, e-commerce, expériences immersives</span></a>
+          <a href="/services/marketing-digital.html"><span class="name">Marketing digital</span><span class="desc">Stratégies ciblées pour votre visibilité</span></a>
+          <a href="/services/referencement-seo.html"><span class="name">Référencement SEO</span><span class="desc">Visibilité durable sur Google</span></a>
+          <a href="/services/logo-identite-visuelle.html"><span class="name">Logo &amp; identité visuelle</span><span class="desc">Logo, couleurs, typographie, univers visuel</span></a>
+          <a href="/services/impression-personnalisation.html"><span class="name">Impression &amp; personnalisation</span><span class="desc">Vêtements, cartes, affiches, supports promo</span></a>
+          <a href="/services/accompagnement-entrepreneurial.html"><span class="name">Accompagnement entrepreneurial</span><span class="desc">Positionnement, stratégie, présence digitale</span></a>
+        </div>
+      </span>
+      <a href="/realisations.html">Réalisations</a>
+      <a href="/a-propos.html">À propos</a>
+      <a href="/contact.html">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="btn-lime" data-open-starter data-track="start_project" data-track-label="header">Devis gratuit</button>
+      <button class="burger-v2" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
   </div>
 </header>
 
-<div class="mobile-menu">
-  <button class="close-btn">Fermer ✕</button>
+<div class="mobile-menu-v2">
+  <span class="close-v2">Fermer ✕</span>
   <a href="/index.html">Accueil</a>
-  <a href="/services.html">Services</a>
+  <a href="/services.html">Expertises</a>
+  <a href="/realisations.html">Réalisations</a>
   <a href="/a-propos.html">À propos</a>
   <a href="/contact.html">Contact</a>
 </div>
 
 <main>
-<section class="service-hero">
+
+<section class="page-hero-v2">
   <div class="wrap">
-    <span class="num-big">02 / Branding</span>
-    <h1>Une image qui vous<br>ressemble.</h1>
-    <p class="sub">Des identités distinctives et personnalisées qui donnent à votre entreprise une image professionnelle, cohérente et mémorable.</p>
-    <div class="hero-ctas" style="margin-top:36px">
-      <button class="btn" data-open-starter><span>Démarrer mon projet</span><span class="sheen"></span></button>
-      <a class="btn-outline" href="/contact.html">Nous écrire</a>
+    <span class="num-big-v2">04 — Branding</span>
+    <h1 class="reveal">Une image qui vous <span class="lime">ressemble.</span></h1>
+    <p class="lede reveal">Des identités distinctives et personnalisées qui donnent à votre entreprise une image professionnelle, cohérente et mémorable.</p>
+    <div class="hero-ctas-v2 reveal">
+      <button class="btn-lime" data-open-starter data-track="start_project" data-track-label="service_logo">Démarrer mon projet</button>
+      <a class="btn-ghost" href="/contact.html">Nous écrire</a>
     </div>
   </div>
 </section>
@@ -82,49 +97,97 @@
   <div class="wrap">
     <div class="section-head reveal">
       <span class="eyebrow eyebrow-line">Ce qui est inclus</span>
-      <h2>Un système d'identité complet</h2>
+      <h2>Un système d'identité complet.</h2>
     </div>
-    <div class="includes-grid reveal-scale">
-      <div class="includes-card"><h3>Logo</h3><p>Une marque visuelle unique, pensée pour rester lisible et forte à toutes les échelles.</p></div>
-      <div class="includes-card"><h3>Palette de couleurs</h3><p>Des couleurs choisies pour ce qu'elles évoquent, pas au hasard.</p></div>
-      <div class="includes-card"><h3>Typographie</h3><p>Des polices qui donnent une voix cohérente à chaque texte de votre marque.</p></div>
-      <div class="includes-card"><h3>Univers visuel</h3><p>Un langage graphique complet — motifs, textures, ton — applicable partout.</p></div>
+    <div class="expertise-grid-v2 reveal-scale">
+      <div class="card-v2"><div class="icon-v2" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 010 18"/></svg></div><h3>Logo</h3><p>Une marque visuelle unique, pensée pour rester lisible et forte à toutes les échelles.</p></div>
+      <div class="card-v2"><div class="icon-v2" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="13.5" cy="6.5" r="2.5"/><circle cx="19" cy="17" r="2.5"/><circle cx="6" cy="17" r="2.5"/></svg></div><h3>Palette de couleurs</h3><p>Des couleurs choisies pour ce qu'elles évoquent, pas au hasard.</p></div>
+      <div class="card-v2"><div class="icon-v2" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7V4h16v3M9 20h6M12 4v16"/></svg></div><h3>Typographie</h3><p>Des polices qui donnent une voix cohérente à chaque texte de votre marque.</p></div>
+      <div class="card-v2"><div class="icon-v2" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></div><h3>Univers visuel</h3><p>Un langage graphique complet — motifs, textures, ton — applicable partout.</p></div>
     </div>
   </div>
 </section>
 
-<div class="wrap"><div class="service-nav reveal">
-  <a href="/services/sites-internet.html">← Création de sites internet</a>
+<section class="section" style="background:var(--bg-nuit)">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow eyebrow-line">Bénéfices pour vous</span>
+      <h2>Une marque qu'on reconnaît du premier coup d'œil.</h2>
+    </div>
+    <div class="expertise-grid-v2 reveal-scale">
+      <div class="card-v2"><div class="icon-v2" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg></div><h3>Crédibilité immédiate</h3><p>Une identité soignée inspire confiance avant même le premier échange.</p></div>
+      <div class="card-v2"><div class="icon-v2" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 21a8 8 0 10-16 0"/><circle cx="12" cy="7" r="4"/></svg></div><h3>Reconnaissance</h3><p>Un visuel cohérent qu'on reconnaît sur chaque support, chaque plateforme.</p></div>
+      <div class="card-v2"><div class="icon-v2" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 3v18h18M7 14l4-4 3 3 5-6"/></svg></div><h3>Cohérence partout</h3><p>Le même langage visuel du site internet jusqu'aux supports imprimés.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow eyebrow-line">Notre processus</span>
+      <h2>De votre idée à vos résultats.</h2>
+    </div>
+    <div class="process-row-v2 reveal-scale">
+      <div class="process-step-v2"><span class="pnum">01</span><h3>Consultation</h3><p>Nous écoutons votre vision, vos objectifs et les réalités de votre entreprise.</p></div>
+      <div class="process-step-v2"><span class="pnum">02</span><h3>Stratégie</h3><p>Nous clarifions ce qui rend votre marque distincte avant de créer quoi que ce soit.</p></div>
+      <div class="process-step-v2"><span class="pnum">03</span><h3>Création</h3><p>Direction créative, logo, couleurs et typographie jusqu'à l'alignement complet.</p></div>
+      <div class="process-step-v2"><span class="pnum">04</span><h3>Livraison</h3><p>Vos fichiers et guides de marque, prêts à être utilisés partout.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="background:var(--bg-nuit)">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow eyebrow-line">Questions fréquentes</span>
+      <h2>Tout ce qu'il faut savoir.</h2>
+    </div>
+    <div class="faq-v2 reveal">
+      <div class="faq-item-v2"><button class="faq-q-v2"><span>Combien coûte la création d'un logo ?</span><span class="plus-v2">+</span></button><div class="faq-a-v2"><p>Ça dépend de l'ampleur du mandat — un simple logo n'a pas la même portée qu'un système d'identité complet. Nous préparons une estimation personnalisée après avoir discuté de votre projet.</p></div></div>
+      <div class="faq-item-v2"><button class="faq-q-v2"><span>Qu'est-ce que je reçois à la fin ?</span><span class="plus-v2">+</span></button><div class="faq-a-v2"><p>Vos fichiers de logo dans les formats nécessaires, votre palette de couleurs, vos typographies et un guide d'utilisation de votre identité visuelle.</p></div></div>
+      <div class="faq-item-v2"><button class="faq-q-v2"><span>Puis-je moderniser un logo existant ?</span><span class="plus-v2">+</span></button><div class="faq-a-v2"><p>Oui, nous travaillons aussi bien sur une refonte que sur une création complète, selon ce qui vaut la peine d'être conservé de votre identité actuelle.</p></div></div>
+      <div class="faq-item-v2"><button class="faq-q-v2"><span>Le logo est-il adapté pour le web et l'impression ?</span><span class="plus-v2">+</span></button><div class="faq-a-v2"><p>Oui, chaque identité est livrée dans des formats pensés pour bien fonctionner à l'écran comme sur des supports imprimés.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap"><div class="service-nav-v2 reveal">
+  <a href="/services/referencement-seo.html">← Référencement SEO</a>
   <a href="/services/impression-personnalisation.html">Impression &amp; personnalisation →</a>
 </div></div>
 
-<section class="final-cta is-near">
-  <div class="glow"></div>
+<section class="cta-lime">
   <div class="wrap">
-    <h2 class="reveal">Prêt à donner vie<br>à votre marque ?</h2>
-    <div class="hero-ctas reveal" style="justify-content:center;margin-top:36px">
-      <button class="btn" data-open-starter><span>Démarrer mon projet</span><span class="sheen"></span></button>
+    <h2 class="reveal">Prêt à donner vie à votre marque ?</h2>
+    <div class="hero-ctas-v2 reveal" style="justify-content:center;margin-top:30px">
+      <button class="btn-dark" data-open-starter data-track="start_project" data-track-label="service_logo_final">Démarrer mon projet</button>
     </div>
   </div>
 </section>
+
 </main>
 
-<footer class="site-footer">
+<footer class="footer-v2">
   <div class="wrap">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <img src="/logo-nav.webp" alt="KREOVYA" width="1077" height="814">
+    <div class="footer-grid-v2">
+      <div class="footer-brand-v2">
+        <a class="brand-v2" href="/index.html">KREOVYA<span class="dot">.</span></a>
         <p>De l'idée à l'impact. Sites internet, identité visuelle, impression et accompagnement entrepreneurial.</p>
       </div>
       <div>
         <h5>Navigation</h5>
         <a href="/index.html">Accueil</a>
-        <a href="/services.html">Services</a>
+        <a href="/services.html">Expertises</a>
+        <a href="/realisations.html">Réalisations</a>
         <a href="/a-propos.html">À propos</a>
+        <a href="/contact.html">Contact</a>
       </div>
       <div>
         <h5>Expertises</h5>
         <a href="/services/sites-internet.html">Sites internet</a>
+        <a href="/services/marketing-digital.html">Marketing digital</a>
+        <a href="/services/referencement-seo.html">Référencement SEO</a>
         <a href="/services/logo-identite-visuelle.html">Logo &amp; identité</a>
         <a href="/services/impression-personnalisation.html">Impression</a>
         <a href="/services/accompagnement-entrepreneurial.html">Accompagnement</a>
@@ -132,67 +195,57 @@
       </div>
       <div>
         <h5>Contact</h5>
-        <a href="mailto:info@kreovya.com">info@kreovya.com</a>
-        <a href="/demarrer-projet.html">Démarrer un projet</a>
+        <a href="/contact.html">Nous écrire</a>
+        <a href="/demarrer-projet.html" data-open-starter>Démarrer un projet</a>
       </div>
     </div>
-    <div class="footer-bottom">
+    <div class="footer-bottom-v2">
       <span>© 2026 KREOVYA. Tous droits réservés.</span>
       <span>De l'idée à l'impact.</span>
     </div>
-    <div class="footer-word">KREOVYA</div>
   </div>
 </footer>
 
-<div class="starter" id="starter">
-  <div class="starter-backdrop"></div>
-  <div class="starter-panel">
-    <button class="starter-close">Fermer ✕</button>
-    <div class="starter-progress"><span class="is-active"></span><span></span><span></span><span></span><span></span><span></span></div>
-    <div class="starter-step is-active" data-field="service">
+<div class="starter-v2" id="starterV2">
+  <div class="starter-v2-backdrop"></div>
+  <div class="starter-v2-panel">
+    <button class="starter-v2-close">Fermer ✕</button>
+    <div class="starter-v2-progress">
+      <span class="is-active"></span><span></span><span></span><span></span><span></span>
+    </div>
+    <div class="starter-v2-step is-active" data-field="service">
       <h3>Que souhaitez-vous créer ?</h3>
-      <div class="starter-options">
-        <button class="starter-option" data-value="Création de site internet"><span>Création de site internet</span><span class="arrow">→</span></button>
-        <button class="starter-option" data-value="Logo & identité visuelle"><span>Logo &amp; identité visuelle</span><span class="arrow">→</span></button>
-        <button class="starter-option" data-value="Impression & personnalisation"><span>Impression &amp; personnalisation</span><span class="arrow">→</span></button>
-        <button class="starter-option" data-value="Accompagnement entrepreneurial"><span>Accompagnement entrepreneurial</span><span class="arrow">→</span></button>
-        <button class="starter-option" data-value="Plusieurs services"><span>Plusieurs services</span><span class="arrow">→</span></button>
+      <div class="starter-v2-options">
+        <button class="starter-v2-option" data-value="Création de site internet"><span>Création de site internet</span><span>→</span></button>
+        <button class="starter-v2-option" data-value="Logo & identité visuelle"><span>Logo &amp; identité visuelle</span><span>→</span></button>
+        <button class="starter-v2-option" data-value="Marketing digital / SEO"><span>Marketing digital / SEO</span><span>→</span></button>
+        <button class="starter-v2-option" data-value="Plusieurs services"><span>Plusieurs services</span><span>→</span></button>
       </div>
     </div>
-    <div class="starter-step" data-field="details">
+    <div class="starter-v2-step" data-field="details">
       <h3>Parlez-nous de votre projet.</h3>
-      <div class="starter-field"><textarea name="details" placeholder="Décrivez votre projet en quelques mots..."></textarea></div>
-      <div class="starter-nav"><span></span><button class="btn-outline" data-next>Continuer</button></div>
+      <div class="starter-v2-field"><textarea name="details" placeholder="Décrivez votre projet en quelques mots..."></textarea></div>
+      <div class="starter-v2-nav"><span></span><button class="btn-ghost" data-next>Continuer</button></div>
     </div>
-    <div class="starter-step" data-field="objectif">
-      <h3>Quel est votre objectif principal ?</h3>
-      <div class="starter-options">
-        <button class="starter-option" data-value="Lancer une nouvelle marque"><span>Lancer une nouvelle marque</span><span class="arrow">→</span></button>
-        <button class="starter-option" data-value="Moderniser mon image"><span>Moderniser mon image actuelle</span><span class="arrow">→</span></button>
-        <button class="starter-option" data-value="Augmenter ma visibilité"><span>Augmenter ma visibilité</span><span class="arrow">→</span></button>
-        <button class="starter-option" data-value="Structurer mon entreprise"><span>Structurer mon entreprise</span><span class="arrow">→</span></button>
-      </div>
-    </div>
-    <div class="starter-step" data-field="delai">
+    <div class="starter-v2-step" data-field="delai">
       <h3>Quand souhaitez-vous commencer ?</h3>
-      <div class="starter-options">
-        <button class="starter-option" data-value="Le plus tôt possible"><span>Le plus tôt possible</span><span class="arrow">→</span></button>
-        <button class="starter-option" data-value="Dans le mois"><span>Dans le mois</span><span class="arrow">→</span></button>
-        <button class="starter-option" data-value="Dans les 3 mois"><span>Dans les 3 mois</span><span class="arrow">→</span></button>
-        <button class="starter-option" data-value="J'explore encore"><span>J'explore encore mes options</span><span class="arrow">→</span></button>
+      <div class="starter-v2-options">
+        <button class="starter-v2-option" data-value="Le plus tôt possible"><span>Le plus tôt possible</span><span>→</span></button>
+        <button class="starter-v2-option" data-value="Dans le mois"><span>Dans le mois</span><span>→</span></button>
+        <button class="starter-v2-option" data-value="Dans les 3 mois"><span>Dans les 3 mois</span><span>→</span></button>
+        <button class="starter-v2-option" data-value="J'explore encore"><span>J'explore encore mes options</span><span>→</span></button>
       </div>
     </div>
-    <div class="starter-step" data-field="contact">
+    <div class="starter-v2-step" data-field="contact">
       <h3>Vos coordonnées.</h3>
-      <div class="starter-field"><label>Nom</label><input type="text" name="nom"></div>
-      <div class="starter-field"><label>Entreprise</label><input type="text" name="entreprise"></div>
-      <div class="starter-field"><label>Courriel</label><input type="email" name="email"></div>
-      <div class="starter-field"><label>Téléphone</label><input type="tel" name="telephone"></div>
-      <div class="starter-nav"><button class="starter-back" data-back>← Retour</button><button class="btn" data-submit><span>Envoyer</span></button></div>
+      <div class="starter-v2-field"><label>Nom</label><input type="text" name="nom"></div>
+      <div class="starter-v2-field"><label>Entreprise</label><input type="text" name="entreprise"></div>
+      <div class="starter-v2-field"><label>Courriel</label><input type="email" name="email"></div>
+      <div class="starter-v2-field"><label>Téléphone</label><input type="tel" name="telephone"></div>
+      <div class="starter-v2-nav"><button class="starter-v2-back" data-back>← Retour</button><button class="btn-lime" data-submit><span>Envoyer</span></button></div>
     </div>
-    <div class="starter-step" data-field="confirmation">
-      <div class="starter-confirm">
-        <div class="glyph"></div>
+    <div class="starter-v2-step" data-field="confirmation">
+      <div class="starter-v2-confirm">
         <h3>Votre idée commence ici.</h3>
         <p class="lede" style="margin:0 auto">Merci ! Nous avons bien reçu votre demande et vous répondrons très rapidement.</p>
       </div>
@@ -200,9 +253,6 @@
   </div>
 </div>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-<script src="https://unpkg.com/lenis/dist/lenis.min.js"></script>
-<script src="/app.js"></script>
+<script src="/app-v2.js"></script>
 </body>
 </html>

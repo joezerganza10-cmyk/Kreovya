@@ -117,6 +117,50 @@ function initStarterV2(){
   });
 }
 
+function initContactFormV2(){
+  const form = document.getElementById('contactForm');
+  if (!form) return;
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const submitBtn = form.querySelector('button[type="submit"]');
+    const originalLabel = submitBtn?.innerHTML;
+    if (submitBtn) { submitBtn.disabled = true; submitBtn.innerHTML = '<span>Envoi…</span>'; }
+
+    try {
+      const data = Object.fromEntries(new FormData(form).entries());
+      const res = await submitToNetlifyV2('contact', data);
+      if (!res.ok) throw new Error('Netlify Forms error');
+      form.reset();
+      form.hidden = true;
+      const confirmMsg = document.createElement('p');
+      confirmMsg.className = 'lede';
+      confirmMsg.style.textAlign = 'center';
+      confirmMsg.textContent = 'Merci ! Votre message a bien été envoyé — nous vous répondrons rapidement.';
+      form.insertAdjacentElement('afterend', confirmMsg);
+      trackEventV2('form_submit', { form: 'contact' });
+    } catch (err) {
+      showToastV2("Erreur d'envoi — réessayez ou écrivez-nous à info@kreovya.com");
+      if (submitBtn) { submitBtn.disabled = false; submitBtn.innerHTML = originalLabel; }
+    }
+  });
+}
+
+function initFaqV2(){
+  document.querySelectorAll('.faq-item-v2').forEach(item => {
+    const q = item.querySelector('.faq-q-v2');
+    const a = item.querySelector('.faq-a-v2');
+    if (!q || !a) return;
+    q.addEventListener('click', () => {
+      const isOpen = item.classList.contains('is-open');
+      document.querySelectorAll('.faq-item-v2.is-open').forEach(other => {
+        if (other !== item) { other.classList.remove('is-open'); other.querySelector('.faq-a-v2').style.maxHeight = null; }
+      });
+      if (isOpen) { item.classList.remove('is-open'); a.style.maxHeight = null; }
+      else { item.classList.add('is-open'); a.style.maxHeight = a.scrollHeight + 'px'; }
+    });
+  });
+}
+
 function initTestimonialsV2(){
   const track = document.querySelector('.testi-track-v2');
   if (!track) return;
@@ -146,5 +190,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initRevealV2();
   initStarterV2();
   initTestimonialsV2();
+  initFaqV2();
+  initContactFormV2();
   initAnalyticsHooksV2();
 });

@@ -216,6 +216,9 @@ button{font-family:inherit;cursor:pointer;background:none;border:none;color:inhe
 .card-v2 p{font-size:14.5px}
 @media (max-width:980px){.expertise-grid-v2{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.expertise-grid-v2{grid-template-columns:1fr}}
+.expertise-grid-v2.cols-6{grid-template-columns:repeat(3,1fr)}
+@media (max-width:980px){.expertise-grid-v2.cols-6{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.expertise-grid-v2.cols-6{grid-template-columns:1fr}}
 
 /* ---------------- Portfolio ---------------- */
 .portfolio-grid-v2{display:grid;grid-template-columns:repeat(2,1fr);gap:32px}
@@ -303,6 +306,66 @@ button{font-family:inherit;cursor:pointer;background:none;border:none;color:inhe
 }
 @media (max-width:860px){.footer-grid-v2{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.footer-grid-v2{grid-template-columns:1fr}}
+
+/* ---------------- Page hero (pages internes) ---------------- */
+.page-hero-v2{padding:168px 0 24px;text-align:center}
+.page-hero-v2 .wrap{max-width:760px;margin:0 auto;padding:0 clamp(20px,5vw,64px)}
+.page-hero-v2 .lede{margin-left:auto;margin-right:auto}
+.page-hero-v2 .hero-ctas-v2{justify-content:center;margin-top:30px}
+
+/* ---------------- Numéro de service (eyebrow) ---------------- */
+.num-big-v2{font-family:'Inter',sans-serif;font-size:12px;letter-spacing:2.6px;text-transform:uppercase;font-weight:600;color:var(--lime);display:inline-flex;align-items:center;gap:10px;margin-bottom:18px}
+.num-big-v2::before{content:'';width:22px;height:1px;background:var(--lime)}
+
+/* ---------------- Story / éditorial (À propos) ---------------- */
+.story-v2{max-width:680px;margin:0 auto}
+.story-v2 p{font-size:16.5px;line-height:1.9;margin-top:22px;color:var(--text-2)}
+.story-v2 p.lead-v2{font-family:'Space Grotesk',sans-serif;font-size:22px;font-weight:600;color:var(--text-1);margin-top:0;line-height:1.45}
+
+/* ---------------- Process (variantes de colonnes) ---------------- */
+.process-row-v2.cols-5{grid-template-columns:repeat(5,1fr)}
+.process-row-v2.cols-6{grid-template-columns:repeat(6,1fr)}
+@media (max-width:980px){.process-row-v2.cols-5,.process-row-v2.cols-6{grid-template-columns:1fr 1fr;border-top:none}
+  .process-row-v2.cols-5 .process-step-v2,.process-row-v2.cols-6 .process-step-v2{border-left:none;border-top:1px solid var(--ligne);padding-top:28px}}
+@media (max-width:560px){.process-row-v2.cols-5,.process-row-v2.cols-6{grid-template-columns:1fr}}
+
+/* ---------------- Navigation précédent/suivant (pages service) ---------------- */
+.service-nav-v2{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;padding:28px 0;border-top:1px solid var(--ligne);border-bottom:1px solid var(--ligne);margin-bottom:8px;font-size:13.5px;font-weight:600}
+.service-nav-v2 a{color:var(--text-2);transition:color .25s}
+.service-nav-v2 a:hover{color:var(--lime)}
+
+/* ---------------- FAQ accordéon ---------------- */
+.faq-v2{max-width:760px;margin:0 auto;display:grid;gap:12px}
+.faq-item-v2{border:1px solid var(--ligne);border-radius:var(--radius);background:var(--bg-nuit);overflow:hidden}
+.faq-q-v2{width:100%;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;text-align:left;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:15.5px;color:var(--text-1)}
+.faq-q-v2 .plus-v2{flex:none;width:22px;height:22px;display:flex;align-items:center;justify-content:center;color:var(--lime);font-size:18px;line-height:1;transition:transform .3s var(--ease)}
+.faq-item-v2.is-open .faq-q-v2 .plus-v2{transform:rotate(45deg)}
+.faq-a-v2{max-height:0;overflow:hidden;transition:max-height .35s var(--ease)}
+.faq-a-v2 p{padding:0 24px 20px;font-size:14.5px;color:var(--text-2)}
+
+/* ---------------- Contact direct (pills) ---------------- */
+.contact-direct-v2{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-bottom:8px}
+.contact-direct-v2 a{display:flex;align-items:center;gap:10px;padding:14px 26px;border:1px solid var(--ligne);border-radius:var(--radius-pill);font-size:13.5px;font-weight:600;transition:border-color .3s var(--ease),background .3s var(--ease),color .3s var(--ease)}
+.contact-direct-v2 a:hover{border-color:var(--lime);background:var(--lime-soft);color:var(--lime)}
+
+/* ---------------- Formulaires (contact, démarrer un projet) ---------------- */
+.form-v2{max-width:640px;margin:0 auto;display:grid;gap:18px}
+.form-grid-v2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.form-grid-v2 .full{grid-column:1/-1}
+.field-v2 label{display:block;font-size:13px;color:var(--text-2);margin-bottom:8px}
+.field-v2 input,.field-v2 textarea{width:100%;background:var(--bg-nuit);border:1px solid var(--ligne);border-radius:var(--radius-sm);padding:14px 16px;color:var(--text-1);font-family:inherit;font-size:14.5px;transition:border-color .25s}
+.field-v2 input:focus,.field-v2 textarea:focus{outline:none;border-color:var(--lime)}
+.field-v2 textarea{min-height:140px;resize:vertical}
+@media (max-width:620px){.form-grid-v2{grid-template-columns:1fr}}
+
+/* ---------------- Starter autonome (page Démarrer un projet) ---------------- */
+.starter-v2.standalone-v2{position:static;display:flex;padding:0;z-index:1}
+.starter-v2.standalone-v2 .starter-v2-backdrop{display:none}
+.starter-v2.standalone-v2 .starter-v2-panel{width:100%;max-width:640px;margin:0 auto}
+
+/* ---------------- Page 404 ---------------- */
+.nf-v2{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px;background:var(--bg-noir)}
+.nf-v2 .brand-v2{font-size:24px;margin-bottom:40px}
 
 /* ---------------- Toast & modal démarrer (reskin minimal) ---------------- */
 .toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);background:var(--bg-nuit);border:1px solid var(--ligne);color:var(--text-1);padding:14px 22px;border-radius:var(--radius-sm);font-size:14px;opacity:0;transition:opacity .3s,transform .3s;z-index:200}

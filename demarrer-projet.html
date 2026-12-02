@@ -23,98 +23,102 @@
 </script>
 <link rel="icon" href="/logo-icon.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles-v2.css">
 </head>
 <body>
 
-<noscript><style>.reveal,.reveal-scale,.stagger>*,.biz-flow{opacity:1!important;transform:none!important}</style></noscript>
+<noscript><style>.reveal,.reveal-scale>*{opacity:1!important;transform:none!important}</style></noscript>
 
-<header class="site-header">
-  <a class="brand-mark" href="/index.html"><img src="/logo-nav.webp" alt="KREOVYA" width="1077" height="814"></a>
-  <nav class="nav-links">
-    <a href="/index.html">Accueil</a>
-    <a href="/services.html">Services</a>
-    <a href="/a-propos.html">À propos</a>
-    <a href="/contact.html">Contact</a>
-  </nav>
-  <div class="nav-cta">
-    <button class="nav-burger" aria-label="Menu"><span></span><span></span><span></span></button>
+<header class="header-v2">
+  <div class="wrap">
+    <a class="brand-v2" href="/index.html">KREOVYA<span class="dot">.</span></a>
+    <nav class="nav-v2">
+      <a href="/index.html">Accueil</a>
+      <span class="nav-v2-services">
+        <a href="/services.html">Expertises</a>
+        <div class="mega-v2">
+          <a href="/services/sites-internet.html"><span class="name">Création de sites internet</span><span class="desc">Vitrines, e-commerce, expériences immersives</span></a>
+          <a href="/services/marketing-digital.html"><span class="name">Marketing digital</span><span class="desc">Stratégies ciblées pour votre visibilité</span></a>
+          <a href="/services/referencement-seo.html"><span class="name">Référencement SEO</span><span class="desc">Visibilité durable sur Google</span></a>
+          <a href="/services/logo-identite-visuelle.html"><span class="name">Logo &amp; identité visuelle</span><span class="desc">Logo, couleurs, typographie, univers visuel</span></a>
+          <a href="/services/impression-personnalisation.html"><span class="name">Impression &amp; personnalisation</span><span class="desc">Vêtements, cartes, affiches, supports promo</span></a>
+          <a href="/services/accompagnement-entrepreneurial.html"><span class="name">Accompagnement entrepreneurial</span><span class="desc">Positionnement, stratégie, présence digitale</span></a>
+        </div>
+      </span>
+      <a href="/realisations.html">Réalisations</a>
+      <a href="/a-propos.html">À propos</a>
+      <a href="/contact.html">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="burger-v2" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
   </div>
 </header>
 
-<div class="mobile-menu">
-  <button class="close-btn">Fermer ✕</button>
+<div class="mobile-menu-v2">
+  <span class="close-v2">Fermer ✕</span>
   <a href="/index.html">Accueil</a>
-  <a href="/services.html">Services</a>
+  <a href="/services.html">Expertises</a>
+  <a href="/realisations.html">Réalisations</a>
   <a href="/a-propos.html">À propos</a>
   <a href="/contact.html">Contact</a>
 </div>
 
 <main>
-<section class="starter-page">
+<section class="page-hero-v2" style="padding-bottom:0">
   <div class="wrap">
-    <div class="section-head reveal">
-      <span class="eyebrow eyebrow-line">Démarrer un projet</span>
-      <h1>Votre idée commence ici.</h1>
-      <p class="lede" style="margin-left:auto;margin-right:auto">Quelques questions suffisent pour que nous puissions comprendre votre projet et vous répondre avec justesse.</p>
-    </div>
+    <span class="eyebrow eyebrow-line" style="justify-content:center">Démarrer un projet</span>
+    <h1 class="reveal">Votre idée <span class="lime">commence ici.</span></h1>
+    <p class="lede reveal">Quelques questions suffisent pour que nous puissions comprendre votre projet et vous répondre avec justesse.</p>
+  </div>
+</section>
 
-    <div class="starter starter-standalone is-open reveal-scale" id="starter">
-      <div class="starter-backdrop"></div>
-      <div class="starter-panel">
-        <button class="starter-close">Fermer ✕</button>
-        <div class="starter-progress"><span class="is-active"></span><span></span><span></span><span></span><span></span><span></span></div>
+<section class="section">
+  <div class="wrap">
+    <div class="starter-v2 standalone-v2 is-open reveal-scale" id="starterV2">
+      <div class="starter-v2-panel">
+        <div class="starter-v2-progress">
+          <span class="is-active"></span><span></span><span></span><span></span><span></span>
+        </div>
 
-        <div class="starter-step is-active" data-field="service">
+        <div class="starter-v2-step is-active" data-field="service">
           <h3>Que souhaitez-vous créer ?</h3>
-          <div class="starter-options">
-            <button class="starter-option" data-value="Création de site internet"><span>Création de site internet</span><span class="arrow">→</span></button>
-            <button class="starter-option" data-value="Logo & identité visuelle"><span>Logo &amp; identité visuelle</span><span class="arrow">→</span></button>
-            <button class="starter-option" data-value="Impression & personnalisation"><span>Impression &amp; personnalisation</span><span class="arrow">→</span></button>
-            <button class="starter-option" data-value="Accompagnement entrepreneurial"><span>Accompagnement entrepreneurial</span><span class="arrow">→</span></button>
-            <button class="starter-option" data-value="Plusieurs services"><span>Plusieurs services</span><span class="arrow">→</span></button>
+          <div class="starter-v2-options">
+            <button class="starter-v2-option" data-value="Création de site internet"><span>Création de site internet</span><span>→</span></button>
+            <button class="starter-v2-option" data-value="Logo & identité visuelle"><span>Logo &amp; identité visuelle</span><span>→</span></button>
+            <button class="starter-v2-option" data-value="Marketing digital / SEO"><span>Marketing digital / SEO</span><span>→</span></button>
+            <button class="starter-v2-option" data-value="Plusieurs services"><span>Plusieurs services</span><span>→</span></button>
           </div>
         </div>
 
-        <div class="starter-step" data-field="details">
+        <div class="starter-v2-step" data-field="details">
           <h3>Parlez-nous de votre projet.</h3>
-          <div class="starter-field"><textarea name="details" placeholder="Décrivez votre projet en quelques mots..."></textarea></div>
-          <div class="starter-nav"><span></span><button class="btn-outline" data-next>Continuer</button></div>
+          <div class="starter-v2-field"><textarea name="details" placeholder="Décrivez votre projet en quelques mots..."></textarea></div>
+          <div class="starter-v2-nav"><span></span><button class="btn-ghost" data-next>Continuer</button></div>
         </div>
 
-        <div class="starter-step" data-field="objectif">
-          <h3>Quel est votre objectif principal ?</h3>
-          <div class="starter-options">
-            <button class="starter-option" data-value="Lancer une nouvelle marque"><span>Lancer une nouvelle marque</span><span class="arrow">→</span></button>
-            <button class="starter-option" data-value="Moderniser mon image"><span>Moderniser mon image actuelle</span><span class="arrow">→</span></button>
-            <button class="starter-option" data-value="Augmenter ma visibilité"><span>Augmenter ma visibilité</span><span class="arrow">→</span></button>
-            <button class="starter-option" data-value="Structurer mon entreprise"><span>Structurer mon entreprise</span><span class="arrow">→</span></button>
-          </div>
-        </div>
-
-        <div class="starter-step" data-field="delai">
+        <div class="starter-v2-step" data-field="delai">
           <h3>Quand souhaitez-vous commencer ?</h3>
-          <div class="starter-options">
-            <button class="starter-option" data-value="Le plus tôt possible"><span>Le plus tôt possible</span><span class="arrow">→</span></button>
-            <button class="starter-option" data-value="Dans le mois"><span>Dans le mois</span><span class="arrow">→</span></button>
-            <button class="starter-option" data-value="Dans les 3 mois"><span>Dans les 3 mois</span><span class="arrow">→</span></button>
-            <button class="starter-option" data-value="J'explore encore"><span>J'explore encore mes options</span><span class="arrow">→</span></button>
+          <div class="starter-v2-options">
+            <button class="starter-v2-option" data-value="Le plus tôt possible"><span>Le plus tôt possible</span><span>→</span></button>
+            <button class="starter-v2-option" data-value="Dans le mois"><span>Dans le mois</span><span>→</span></button>
+            <button class="starter-v2-option" data-value="Dans les 3 mois"><span>Dans les 3 mois</span><span>→</span></button>
+            <button class="starter-v2-option" data-value="J'explore encore"><span>J'explore encore mes options</span><span>→</span></button>
           </div>
         </div>
 
-        <div class="starter-step" data-field="contact">
+        <div class="starter-v2-step" data-field="contact">
           <h3>Vos coordonnées.</h3>
-          <div class="starter-field"><label>Nom</label><input type="text" name="nom"></div>
-          <div class="starter-field"><label>Entreprise</label><input type="text" name="entreprise"></div>
-          <div class="starter-field"><label>Courriel</label><input type="email" name="email"></div>
-          <div class="starter-field"><label>Téléphone</label><input type="tel" name="telephone"></div>
-          <div class="starter-nav"><button class="starter-back" data-back>← Retour</button><button class="btn" data-submit><span>Envoyer</span></button></div>
+          <div class="starter-v2-field"><label>Nom</label><input type="text" name="nom"></div>
+          <div class="starter-v2-field"><label>Entreprise</label><input type="text" name="entreprise"></div>
+          <div class="starter-v2-field"><label>Courriel</label><input type="email" name="email"></div>
+          <div class="starter-v2-field"><label>Téléphone</label><input type="tel" name="telephone"></div>
+          <div class="starter-v2-nav"><button class="starter-v2-back" data-back>← Retour</button><button class="btn-lime" data-submit><span>Envoyer</span></button></div>
         </div>
 
-        <div class="starter-step" data-field="confirmation">
-          <div class="starter-confirm">
-            <div class="glyph"></div>
+        <div class="starter-v2-step" data-field="confirmation">
+          <div class="starter-v2-confirm">
             <h3>Votre idée commence ici.</h3>
             <p class="lede" style="margin:0 auto">Merci ! Nous avons bien reçu votre demande et vous répondrons très rapidement.</p>
             <div style="margin-top:30px"><a class="btn-ghost" href="/index.html">Retour à l'accueil →</a></div>
@@ -126,22 +130,26 @@
 </section>
 </main>
 
-<footer class="site-footer">
+<footer class="footer-v2">
   <div class="wrap">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <img src="/logo-nav.webp" alt="KREOVYA" width="1077" height="814">
+    <div class="footer-grid-v2">
+      <div class="footer-brand-v2">
+        <a class="brand-v2" href="/index.html">KREOVYA<span class="dot">.</span></a>
         <p>De l'idée à l'impact. Sites internet, identité visuelle, impression et accompagnement entrepreneurial.</p>
       </div>
       <div>
         <h5>Navigation</h5>
         <a href="/index.html">Accueil</a>
-        <a href="/services.html">Services</a>
+        <a href="/services.html">Expertises</a>
+        <a href="/realisations.html">Réalisations</a>
         <a href="/a-propos.html">À propos</a>
+        <a href="/contact.html">Contact</a>
       </div>
       <div>
         <h5>Expertises</h5>
         <a href="/services/sites-internet.html">Sites internet</a>
+        <a href="/services/marketing-digital.html">Marketing digital</a>
+        <a href="/services/referencement-seo.html">Référencement SEO</a>
         <a href="/services/logo-identite-visuelle.html">Logo &amp; identité</a>
         <a href="/services/impression-personnalisation.html">Impression</a>
         <a href="/services/accompagnement-entrepreneurial.html">Accompagnement</a>
@@ -149,21 +157,17 @@
       </div>
       <div>
         <h5>Contact</h5>
-        <a href="mailto:info@kreovya.com">info@kreovya.com</a>
-        <a href="/demarrer-projet.html">Démarrer un projet</a>
+        <a href="/contact.html">Nous écrire</a>
+        <a href="/demarrer-projet.html" data-open-starter>Démarrer un projet</a>
       </div>
     </div>
-    <div class="footer-bottom">
+    <div class="footer-bottom-v2">
       <span>© 2026 KREOVYA. Tous droits réservés.</span>
       <span>De l'idée à l'impact.</span>
     </div>
-    <div class="footer-word">KREOVYA</div>
   </div>
 </footer>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-<script src="https://unpkg.com/lenis/dist/lenis.min.js"></script>
-<script src="/app.js"></script>
+<script src="/app-v2.js"></script>
 </body>
 </html>

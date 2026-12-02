@@ -13,8 +13,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/logo-icon.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles-v2.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -41,41 +41,13 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Combien coûte la création d'un site internet à Sherbrooke ?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Le coût dépend de l'ampleur du projet — un site vitrine, une boutique en ligne et une expérience immersive n'ont pas le même niveau de complexité. Nous préparons une estimation personnalisée après avoir discuté de vos besoins, via le formulaire Démarrer un projet." }
-        },
-        {
-          "@type": "Question",
-          "name": "Combien de temps faut-il pour créer un site internet ?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Ça varie selon la complexité du projet, généralement de quelques semaines pour un site vitrine à davantage pour une boutique en ligne ou une expérience sur mesure plus élaborée." }
-        },
-        {
-          "@type": "Question",
-          "name": "Puis-je faire refaire mon site existant ?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Oui, la refonte de site est l'une de nos spécialités — nous évaluons ce qui fonctionne déjà et concevons une nouvelle expérience plus moderne et performante." }
-        },
-        {
-          "@type": "Question",
-          "name": "Créez-vous des boutiques en ligne ?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Oui, nous concevons des boutiques en ligne pensées pour la conversion, du catalogue jusqu'au paiement." }
-        },
-        {
-          "@type": "Question",
-          "name": "Est-ce que mon site sera adapté aux téléphones ?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Oui, chaque site que nous créons est entièrement responsive et pensé pour bien fonctionner sur mobile, tablette et ordinateur." }
-        },
-        {
-          "@type": "Question",
-          "name": "Est-ce que vous vous occupez du référencement Google ?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Chaque site est construit avec des bases techniques solides pour le référencement (structure, métadonnées, performance). Le SEO dépendant de nombreux facteurs externes, nous ne garantissons pas de résultat de positionnement précis." }
-        },
-        {
-          "@type": "Question",
-          "name": "Travaillez-vous uniquement avec des entreprises de Sherbrooke ?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Sherbrooke et l'Estrie sont notre marché principal, mais nous accompagnons aussi des entrepreneurs ailleurs au Québec." }
-        }
+        { "@type": "Question", "name": "Combien coûte la création d'un site internet à Sherbrooke ?", "acceptedAnswer": { "@type": "Answer", "text": "Le coût dépend de l'ampleur du projet — un site vitrine, une boutique en ligne et une expérience immersive n'ont pas le même niveau de complexité. Nous préparons une estimation personnalisée après avoir discuté de vos besoins, via le formulaire Démarrer un projet." } },
+        { "@type": "Question", "name": "Combien de temps faut-il pour créer un site internet ?", "acceptedAnswer": { "@type": "Answer", "text": "Ça varie selon la complexité du projet, généralement de quelques semaines pour un site vitrine à davantage pour une boutique en ligne ou une expérience sur mesure plus élaborée." } },
+        { "@type": "Question", "name": "Puis-je faire refaire mon site existant ?", "acceptedAnswer": { "@type": "Answer", "text": "Oui, la refonte de site est l'une de nos spécialités — nous évaluons ce qui fonctionne déjà et concevons une nouvelle expérience plus moderne et performante." } },
+        { "@type": "Question", "name": "Créez-vous des boutiques en ligne ?", "acceptedAnswer": { "@type": "Answer", "text": "Oui, nous concevons des boutiques en ligne pensées pour la conversion, du catalogue jusqu'au paiement." } },
+        { "@type": "Question", "name": "Est-ce que mon site sera adapté aux téléphones ?", "acceptedAnswer": { "@type": "Answer", "text": "Oui, chaque site que nous créons est entièrement responsive et pensé pour bien fonctionner sur mobile, tablette et ordinateur." } },
+        { "@type": "Question", "name": "Est-ce que vous vous occupez du référencement Google ?", "acceptedAnswer": { "@type": "Answer", "text": "Chaque site est construit avec des bases techniques solides pour le référencement (structure, métadonnées, performance). Le SEO dépendant de nombreux facteurs externes, nous ne garantissons pas de résultat de positionnement précis." } },
+        { "@type": "Question", "name": "Travaillez-vous uniquement avec des entreprises de Sherbrooke ?", "acceptedAnswer": { "@type": "Answer", "text": "Sherbrooke et l'Estrie sont notre marché principal, mais nous accompagnons aussi des entrepreneurs ailleurs au Québec." } }
       ]
     }
   ]
@@ -84,39 +56,54 @@
 </head>
 <body>
 
-<noscript><style>.reveal,.reveal-scale,.stagger>*,.biz-flow{opacity:1!important;transform:none!important}</style></noscript>
+<noscript><style>.reveal,.reveal-scale>*{opacity:1!important;transform:none!important}</style></noscript>
 
-<header class="site-header">
-  <a class="brand-mark" href="/index.html"><img src="/logo-nav.webp" alt="KREOVYA" width="1077" height="814"></a>
-  <nav class="nav-links">
-    <a href="/index.html">Accueil</a>
-    <a href="/services.html">Services</a>
-    <a href="/a-propos.html">À propos</a>
-    <a href="/contact.html">Contact</a>
-  </nav>
-  <div class="nav-cta">
-    <button class="btn" data-open-starter><span>Démarrer un projet</span><span class="sheen"></span></button>
-    <button class="nav-burger" aria-label="Menu"><span></span><span></span><span></span></button>
+<header class="header-v2">
+  <div class="wrap">
+    <a class="brand-v2" href="/index.html">KREOVYA<span class="dot">.</span></a>
+    <nav class="nav-v2">
+      <a href="/index.html">Accueil</a>
+      <span class="nav-v2-services">
+        <a href="/services.html">Expertises</a>
+        <div class="mega-v2">
+          <a href="/services/sites-internet.html"><span class="name">Création de sites internet</span><span class="desc">Vitrines, e-commerce, expériences immersives</span></a>
+          <a href="/services/marketing-digital.html"><span class="name">Marketing digital</span><span class="desc">Stratégies ciblées pour votre visibilité</span></a>
+          <a href="/services/referencement-seo.html"><span class="name">Référencement SEO</span><span class="desc">Visibilité durable sur Google</span></a>
+          <a href="/services/logo-identite-visuelle.html"><span class="name">Logo &amp; identité visuelle</span><span class="desc">Logo, couleurs, typographie, univers visuel</span></a>
+          <a href="/services/impression-personnalisation.html"><span class="name">Impression &amp; personnalisation</span><span class="desc">Vêtements, cartes, affiches, supports promo</span></a>
+          <a href="/services/accompagnement-entrepreneurial.html"><span class="name">Accompagnement entrepreneurial</span><span class="desc">Positionnement, stratégie, présence digitale</span></a>
+        </div>
+      </span>
+      <a href="/realisations.html">Réalisations</a>
+      <a href="/a-propos.html">À propos</a>
+      <a href="/contact.html">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="btn-lime" data-open-starter data-track="start_project" data-track-label="header">Devis gratuit</button>
+      <button class="burger-v2" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
   </div>
 </header>
 
-<div class="mobile-menu">
-  <button class="close-btn">Fermer ✕</button>
+<div class="mobile-menu-v2">
+  <span class="close-v2">Fermer ✕</span>
   <a href="/index.html">Accueil</a>
-  <a href="/services.html">Services</a>
+  <a href="/services.html">Expertises</a>
+  <a href="/realisations.html">Réalisations</a>
   <a href="/a-propos.html">À propos</a>
   <a href="/contact.html">Contact</a>
 </div>
 
 <main>
-<section class="service-hero">
+
+<section class="page-hero-v2">
   <div class="wrap">
-    <span class="num-big">Sherbrooke &amp; Estrie</span>
-    <h1>Création de sites internet à Sherbrooke</h1>
-    <p class="sub">KREOVYA accompagne les entrepreneurs, entreprises et organisations de Sherbrooke et de l'Estrie qui souhaitent une présence digitale professionnelle, moderne et performante — pas un simple site, une véritable expérience de marque.</p>
-    <div class="hero-ctas" style="margin-top:36px">
-      <button class="btn" data-open-starter data-track="start_project" data-track-label="landing_sherbrooke"><span>Démarrer mon projet</span><span class="sheen"></span></button>
-      <a class="btn-outline" href="/services/sites-internet.html">En savoir plus sur nos sites</a>
+    <span class="num-big-v2">Sherbrooke &amp; Estrie</span>
+    <h1 class="reveal">Création de site internet à <span class="lime">Sherbrooke.</span></h1>
+    <p class="lede reveal">KREOVYA accompagne les entrepreneurs, entreprises et organisations de Sherbrooke et de l'Estrie qui souhaitent une présence digitale professionnelle, moderne et performante — pas un simple site, une véritable expérience de marque.</p>
+    <div class="hero-ctas-v2 reveal">
+      <button class="btn-lime" data-open-starter data-track="start_project" data-track-label="landing_sherbrooke">Démarrer mon projet</button>
+      <a class="btn-ghost" href="/services/sites-internet.html">En savoir plus sur nos sites</a>
     </div>
   </div>
 </section>
@@ -125,31 +112,31 @@
   <div class="wrap">
     <div class="section-head reveal">
       <span class="eyebrow eyebrow-line">Pourquoi investir dans un site professionnel</span>
-      <h2>Votre premier contact avec un client, c'est souvent votre site</h2>
-      <p class="lede" style="margin-left:auto;margin-right:auto">Avant même de vous rencontrer, vos clients potentiels se font une opinion à partir de votre présence en ligne. Un site dépassé ou absent envoie un message — un site soigné en envoie un autre.</p>
+      <h2>Votre premier contact avec un client, c'est souvent votre site.</h2>
+      <p class="lede">Avant même de vous rencontrer, vos clients potentiels se font une opinion à partir de votre présence en ligne. Un site dépassé ou absent envoie un message — un site soigné en envoie un autre.</p>
     </div>
-    <div class="includes-grid reveal-scale">
-      <div class="includes-card"><h3>Crédibilité immédiate</h3><p>Un site professionnel rassure avant même le premier échange.</p></div>
-      <div class="includes-card"><h3>Visibilité 24/7</h3><p>Votre entreprise reste accessible même en dehors des heures d'ouverture.</p></div>
-      <div class="includes-card"><h3>Contrôle de votre image</h3><p>Vous décidez comment votre entreprise est présentée, plutôt que de dépendre uniquement des réseaux sociaux.</p></div>
-      <div class="includes-card"><h3>Base pour grandir</h3><p>Un socle solide pour vos futures campagnes, votre référencement et votre croissance.</p></div>
+    <div class="expertise-grid-v2 reveal-scale">
+      <div class="card-v2"><div class="icon-v2" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg></div><h3>Crédibilité immédiate</h3><p>Un site professionnel rassure avant même le premier échange.</p></div>
+      <div class="card-v2"><div class="icon-v2" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l3 2"/></svg></div><h3>Visibilité 24/7</h3><p>Votre entreprise reste accessible même en dehors des heures d'ouverture.</p></div>
+      <div class="card-v2"><div class="icon-v2" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg></div><h3>Contrôle de votre image</h3><p>Vous décidez comment votre entreprise est présentée, plutôt que de dépendre uniquement des réseaux sociaux.</p></div>
+      <div class="card-v2"><div class="icon-v2" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20V10M12 20V4M20 20v-7"/></svg></div><h3>Base pour grandir</h3><p>Un socle solide pour vos futures campagnes, votre référencement et votre croissance.</p></div>
     </div>
   </div>
 </section>
 
-<section class="section" style="background:var(--obsidienne)">
+<section class="section" style="background:var(--bg-nuit)">
   <div class="wrap">
     <div class="section-head reveal">
       <span class="eyebrow eyebrow-line">Nos solutions web</span>
-      <h2>Un site pensé pour votre réalité, pas un gabarit</h2>
+      <h2>Un site pensé pour votre réalité, pas un gabarit.</h2>
     </div>
-    <div class="includes-grid reveal-scale">
-      <div class="includes-card"><h3>Sites vitrines</h3><p>Présentez votre entreprise, vos services et votre histoire avec clarté.</p></div>
-      <div class="includes-card"><h3>E-commerce</h3><p>Vendez en ligne avec une boutique pensée pour la conversion.</p></div>
-      <div class="includes-card"><h3>Sites immersifs &amp; expériences 3D</h3><p>Pour les marques qui veulent marquer les esprits, au-delà du site standard.</p></div>
-      <div class="includes-card"><h3>Refonte de site existant</h3><p>Modernisez un site dépassé sans repartir de zéro.</p></div>
+    <div class="expertise-grid-v2 reveal-scale">
+      <div class="card-v2"><div class="icon-v2" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/></svg></div><h3>Sites vitrines</h3><p>Présentez votre entreprise, vos services et votre histoire avec clarté.</p></div>
+      <div class="card-v2"><div class="icon-v2" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg></div><h3>E-commerce</h3><p>Vendez en ligne avec une boutique pensée pour la conversion.</p></div>
+      <div class="card-v2"><div class="icon-v2" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11l18-8-8 18-2-8-8-2z"/></svg></div><h3>Sites immersifs &amp; expériences 3D</h3><p>Pour les marques qui veulent marquer les esprits, au-delà du site standard.</p></div>
+      <div class="card-v2"><div class="icon-v2" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 3v18h18M7 14l4-4 3 3 5-6"/></svg></div><h3>Refonte de site existant</h3><p>Modernisez un site dépassé sans repartir de zéro.</p></div>
     </div>
-    <div style="text-align:center;margin-top:44px" class="reveal">
+    <div style="text-align:center;margin-top:36px" class="reveal">
       <a class="btn-ghost" href="/services/sites-internet.html">Explorer nos sites internet en détail →</a>
     </div>
   </div>
@@ -158,185 +145,157 @@
 <section class="section">
   <div class="wrap">
     <div class="section-head reveal">
-      <span class="eyebrow eyebrow-line">Pourquoi Kreovya</span>
+      <span class="eyebrow eyebrow-line">Pourquoi KREOVYA</span>
       <h2>Plus qu'une agence. Un partenaire pour votre vision.</h2>
     </div>
-    <div class="why-grid reveal-scale">
-      <div class="why-card"><div class="glyph"></div><h3>Sur mesure</h3><p>Chaque projet commence par votre vision, jamais par un gabarit.</p></div>
-      <div class="why-card"><div class="glyph"></div><h3>Créativité</h3><p>Nous cherchons des solutions distinctives plutôt que génériques.</p></div>
-      <div class="why-card"><div class="glyph"></div><h3>Technologie</h3><p>Des outils numériques modernes au service d'expériences plus fortes.</p></div>
-      <div class="why-card"><div class="glyph"></div><h3>Accompagnement</h3><p>Nous restons concentrés sur l'entrepreneur, pas seulement le livrable.</p></div>
+    <div class="expertise-grid-v2 reveal-scale">
+      <div class="card-v2"><div class="icon-v2" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg></div><h3>Sur mesure</h3><p>Chaque projet commence par votre vision, jamais par un gabarit.</p></div>
+      <div class="card-v2"><div class="icon-v2" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11l18-8-8 18-2-8-8-2z"/></svg></div><h3>Créativité</h3><p>Nous cherchons des solutions distinctives plutôt que génériques.</p></div>
+      <div class="card-v2"><div class="icon-v2" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M13 2L3 14h8l-1 8 10-12h-8z"/></svg></div><h3>Technologie</h3><p>Des outils numériques modernes au service d'expériences plus fortes.</p></div>
+      <div class="card-v2"><div class="icon-v2" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 21a8 8 0 10-16 0"/><circle cx="12" cy="7" r="4"/></svg></div><h3>Accompagnement</h3><p>Nous restons concentrés sur l'entrepreneur, pas seulement le livrable.</p></div>
     </div>
   </div>
 </section>
 
-<section class="section" style="background:var(--obsidienne)">
+<section class="section" style="background:var(--bg-nuit)">
   <div class="wrap">
     <div class="section-head reveal">
       <span class="eyebrow eyebrow-line">Comment se déroule votre projet</span>
-      <h2>De la découverte au lancement</h2>
+      <h2>De la découverte au lancement.</h2>
     </div>
-    <div class="process-list reveal">
-      <div class="process-item"><span class="process-num">01</span><div><h3>Découverte</h3><p>On discute de votre entreprise, votre vision et vos objectifs.</p></div></div>
-      <div class="process-item"><span class="process-num">02</span><div><h3>Stratégie</h3><p>Nous définissons la structure et le positionnement de votre site.</p></div></div>
-      <div class="process-item"><span class="process-num">03</span><div><h3>Design</h3><p>Direction créative et maquettes adaptées à votre image de marque.</p></div></div>
-      <div class="process-item"><span class="process-num">04</span><div><h3>Développement</h3><p>Construction du site, performance et adaptation mobile.</p></div></div>
-      <div class="process-item"><span class="process-num">05</span><div><h3>Lancement</h3><p>Mise en ligne de votre site, prêt à accueillir vos visiteurs.</p></div></div>
-      <div class="process-item"><span class="process-num">06</span><div><h3>Accompagnement</h3><p>Nous restons disponibles pour vos ajustements et votre croissance.</p></div></div>
+    <div class="process-row-v2 cols-6 reveal-scale">
+      <div class="process-step-v2"><span class="pnum">01</span><h3>Découverte</h3><p>On discute de votre entreprise, votre vision et vos objectifs.</p></div>
+      <div class="process-step-v2"><span class="pnum">02</span><h3>Stratégie</h3><p>Nous définissons la structure et le positionnement de votre site.</p></div>
+      <div class="process-step-v2"><span class="pnum">03</span><h3>Design</h3><p>Direction créative et maquettes adaptées à votre image de marque.</p></div>
+      <div class="process-step-v2"><span class="pnum">04</span><h3>Développement</h3><p>Construction du site, performance et adaptation mobile.</p></div>
+      <div class="process-step-v2"><span class="pnum">05</span><h3>Lancement</h3><p>Mise en ligne de votre site, prêt à accueillir vos visiteurs.</p></div>
+      <div class="process-step-v2"><span class="pnum">06</span><h3>Accompagnement</h3><p>Nous restons disponibles pour vos ajustements et votre croissance.</p></div>
     </div>
-    <div style="text-align:center;margin-top:48px" class="reveal">
-      <button class="btn" data-open-starter data-track="start_project" data-track-label="landing_sherbrooke_process"><span>Parler de mon projet</span><span class="sheen"></span></button>
+    <div style="text-align:center;margin-top:40px" class="reveal">
+      <button class="btn-lime" data-open-starter data-track="start_project" data-track-label="landing_sherbrooke_process">Parler de mon projet</button>
     </div>
   </div>
 </section>
 
 <section class="section">
-  <div class="wrap local-block">
+  <div class="wrap story-v2">
     <div class="section-head reveal">
       <span class="eyebrow eyebrow-line">Sherbrooke &amp; Estrie</span>
-      <h2>Un partenaire qui connaît son marché</h2>
+      <h2>Un partenaire qui connaît son marché.</h2>
     </div>
     <p class="reveal">Sherbrooke et l'Estrie comptent une communauté entrepreneuriale active — des commerces locaux aux organisations en croissance, en passant par les indépendants qui bâtissent leur marque. KREOVYA accompagne cette diversité avec une même exigence : une présence web qui reflète vraiment le sérieux et la qualité du travail derrière chaque entreprise.</p>
     <p class="reveal">Que vous soyez en plein cœur de Sherbrooke ou ailleurs en Estrie, nous travaillons avec vous du premier échange jusqu'au lancement de votre site.</p>
   </div>
 </section>
 
-<section class="section" style="background:var(--obsidienne)">
+<section class="section" style="background:var(--bg-nuit)">
   <div class="wrap">
     <div class="section-head reveal">
       <span class="eyebrow eyebrow-line">Questions fréquentes</span>
-      <h2>Tout ce qu'il faut savoir</h2>
+      <h2>Tout ce qu'il faut savoir.</h2>
     </div>
-    <div class="faq-list">
-      <div class="faq-item">
-        <button class="faq-q"><span>Combien coûte la création d'un site internet à Sherbrooke ?</span><span class="plus">+</span></button>
-        <div class="faq-a"><p>Le coût dépend de l'ampleur du projet — un site vitrine, une boutique en ligne et une expérience immersive n'ont pas le même niveau de complexité. Nous préparons une estimation personnalisée après avoir discuté de vos besoins, via le formulaire Démarrer un projet.</p></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q"><span>Combien de temps faut-il pour créer un site internet ?</span><span class="plus">+</span></button>
-        <div class="faq-a"><p>Ça varie selon la complexité du projet, généralement de quelques semaines pour un site vitrine à davantage pour une boutique en ligne ou une expérience sur mesure plus élaborée.</p></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q"><span>Puis-je faire refaire mon site existant ?</span><span class="plus">+</span></button>
-        <div class="faq-a"><p>Oui, la refonte de site est l'une de nos spécialités — nous évaluons ce qui fonctionne déjà et concevons une nouvelle expérience plus moderne et performante.</p></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q"><span>Créez-vous des boutiques en ligne ?</span><span class="plus">+</span></button>
-        <div class="faq-a"><p>Oui, nous concevons des boutiques en ligne pensées pour la conversion, du catalogue jusqu'au paiement.</p></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q"><span>Est-ce que mon site sera adapté aux téléphones ?</span><span class="plus">+</span></button>
-        <div class="faq-a"><p>Oui, chaque site que nous créons est entièrement responsive et pensé pour bien fonctionner sur mobile, tablette et ordinateur.</p></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q"><span>Est-ce que vous vous occupez du référencement Google ?</span><span class="plus">+</span></button>
-        <div class="faq-a"><p>Chaque site est construit avec des bases techniques solides pour le référencement (structure, métadonnées, performance). Le SEO dépendant de nombreux facteurs externes, nous ne garantissons pas de résultat de positionnement précis.</p></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q"><span>Travaillez-vous uniquement avec des entreprises de Sherbrooke ?</span><span class="plus">+</span></button>
-        <div class="faq-a"><p>Sherbrooke et l'Estrie sont notre marché principal, mais nous accompagnons aussi des entrepreneurs ailleurs au Québec.</p></div>
-      </div>
+    <div class="faq-v2 reveal">
+      <div class="faq-item-v2"><button class="faq-q-v2"><span>Combien coûte la création d'un site internet à Sherbrooke ?</span><span class="plus-v2">+</span></button><div class="faq-a-v2"><p>Le coût dépend de l'ampleur du projet — un site vitrine, une boutique en ligne et une expérience immersive n'ont pas le même niveau de complexité. Nous préparons une estimation personnalisée après avoir discuté de vos besoins, via le formulaire Démarrer un projet.</p></div></div>
+      <div class="faq-item-v2"><button class="faq-q-v2"><span>Combien de temps faut-il pour créer un site internet ?</span><span class="plus-v2">+</span></button><div class="faq-a-v2"><p>Ça varie selon la complexité du projet, généralement de quelques semaines pour un site vitrine à davantage pour une boutique en ligne ou une expérience sur mesure plus élaborée.</p></div></div>
+      <div class="faq-item-v2"><button class="faq-q-v2"><span>Puis-je faire refaire mon site existant ?</span><span class="plus-v2">+</span></button><div class="faq-a-v2"><p>Oui, la refonte de site est l'une de nos spécialités — nous évaluons ce qui fonctionne déjà et concevons une nouvelle expérience plus moderne et performante.</p></div></div>
+      <div class="faq-item-v2"><button class="faq-q-v2"><span>Créez-vous des boutiques en ligne ?</span><span class="plus-v2">+</span></button><div class="faq-a-v2"><p>Oui, nous concevons des boutiques en ligne pensées pour la conversion, du catalogue jusqu'au paiement.</p></div></div>
+      <div class="faq-item-v2"><button class="faq-q-v2"><span>Est-ce que mon site sera adapté aux téléphones ?</span><span class="plus-v2">+</span></button><div class="faq-a-v2"><p>Oui, chaque site que nous créons est entièrement responsive et pensé pour bien fonctionner sur mobile, tablette et ordinateur.</p></div></div>
+      <div class="faq-item-v2"><button class="faq-q-v2"><span>Est-ce que vous vous occupez du référencement Google ?</span><span class="plus-v2">+</span></button><div class="faq-a-v2"><p>Chaque site est construit avec des bases techniques solides pour le référencement (structure, métadonnées, performance). Le SEO dépendant de nombreux facteurs externes, nous ne garantissons pas de résultat de positionnement précis.</p></div></div>
+      <div class="faq-item-v2"><button class="faq-q-v2"><span>Travaillez-vous uniquement avec des entreprises de Sherbrooke ?</span><span class="plus-v2">+</span></button><div class="faq-a-v2"><p>Sherbrooke et l'Estrie sont notre marché principal, mais nous accompagnons aussi des entrepreneurs ailleurs au Québec.</p></div></div>
     </div>
   </div>
 </section>
 
-<section class="final-cta is-near">
-  <div class="glow"></div>
+<section class="cta-lime">
   <div class="wrap">
-    <h2 class="reveal">Votre site internet à Sherbrooke<br>commence ici.</h2>
-    <p class="lede reveal" style="margin:20px auto 0">Parlez-nous de votre entreprise — nous vous aiderons à transformer votre vision en site professionnel.</p>
-    <div class="hero-ctas reveal" style="justify-content:center;margin-top:36px">
-      <button class="btn" data-open-starter data-track="start_project" data-track-label="landing_sherbrooke_final"><span>Démarrer mon projet</span><span class="sheen"></span></button>
-      <a class="btn-outline" href="/contact.html">Nous contacter</a>
+    <h2 class="reveal">Votre site internet à Sherbrooke commence ici.</h2>
+    <p class="lede reveal">Parlez-nous de votre entreprise — nous vous aiderons à transformer votre vision en site professionnel.</p>
+    <div class="hero-ctas-v2 reveal" style="justify-content:center;margin-top:30px">
+      <button class="btn-dark" data-open-starter data-track="start_project" data-track-label="landing_sherbrooke_final">Démarrer mon projet</button>
+      <a class="btn-ghost" href="/contact.html" style="border-color:rgba(8,11,18,.3);color:var(--bg-noir)">Nous contacter</a>
     </div>
   </div>
 </section>
+
 </main>
 
-<footer class="site-footer">
+<footer class="footer-v2">
   <div class="wrap">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <img src="/logo-nav.webp" alt="KREOVYA" width="1077" height="814">
+    <div class="footer-grid-v2">
+      <div class="footer-brand-v2">
+        <a class="brand-v2" href="/index.html">KREOVYA<span class="dot">.</span></a>
         <p>De l'idée à l'impact. Sites internet, identité visuelle, impression et accompagnement entrepreneurial.</p>
       </div>
       <div>
         <h5>Navigation</h5>
         <a href="/index.html">Accueil</a>
-        <a href="/services.html">Services</a>
+        <a href="/services.html">Expertises</a>
+        <a href="/realisations.html">Réalisations</a>
         <a href="/a-propos.html">À propos</a>
         <a href="/contact.html">Contact</a>
       </div>
       <div>
         <h5>Expertises</h5>
         <a href="/services/sites-internet.html">Sites internet</a>
+        <a href="/services/marketing-digital.html">Marketing digital</a>
+        <a href="/services/referencement-seo.html">Référencement SEO</a>
         <a href="/services/logo-identite-visuelle.html">Logo &amp; identité</a>
         <a href="/services/impression-personnalisation.html">Impression</a>
         <a href="/services/accompagnement-entrepreneurial.html">Accompagnement</a>
       </div>
       <div>
         <h5>Contact</h5>
-        <a href="mailto:info@kreovya.com">info@kreovya.com</a>
-        <a href="/demarrer-projet.html">Démarrer un projet</a>
+        <a href="/contact.html">Nous écrire</a>
+        <a href="/demarrer-projet.html" data-open-starter>Démarrer un projet</a>
       </div>
     </div>
-    <div class="footer-bottom">
+    <div class="footer-bottom-v2">
       <span>© 2026 KREOVYA. Tous droits réservés.</span>
       <span>De l'idée à l'impact.</span>
     </div>
-    <div class="footer-word">KREOVYA</div>
   </div>
 </footer>
 
-<div class="starter" id="starter">
-  <div class="starter-backdrop"></div>
-  <div class="starter-panel">
-    <button class="starter-close">Fermer ✕</button>
-    <div class="starter-progress"><span class="is-active"></span><span></span><span></span><span></span><span></span><span></span></div>
-    <div class="starter-step is-active" data-field="service">
+<div class="starter-v2" id="starterV2">
+  <div class="starter-v2-backdrop"></div>
+  <div class="starter-v2-panel">
+    <button class="starter-v2-close">Fermer ✕</button>
+    <div class="starter-v2-progress">
+      <span class="is-active"></span><span></span><span></span><span></span><span></span>
+    </div>
+    <div class="starter-v2-step is-active" data-field="service">
       <h3>Que souhaitez-vous créer ?</h3>
-      <div class="starter-options">
-        <button class="starter-option" data-value="Création de site internet"><span>Création de site internet</span><span class="arrow">→</span></button>
-        <button class="starter-option" data-value="Logo & identité visuelle"><span>Logo &amp; identité visuelle</span><span class="arrow">→</span></button>
-        <button class="starter-option" data-value="Impression & personnalisation"><span>Impression &amp; personnalisation</span><span class="arrow">→</span></button>
-        <button class="starter-option" data-value="Accompagnement entrepreneurial"><span>Accompagnement entrepreneurial</span><span class="arrow">→</span></button>
-        <button class="starter-option" data-value="Plusieurs services"><span>Plusieurs services</span><span class="arrow">→</span></button>
+      <div class="starter-v2-options">
+        <button class="starter-v2-option" data-value="Création de site internet"><span>Création de site internet</span><span>→</span></button>
+        <button class="starter-v2-option" data-value="Logo & identité visuelle"><span>Logo &amp; identité visuelle</span><span>→</span></button>
+        <button class="starter-v2-option" data-value="Marketing digital / SEO"><span>Marketing digital / SEO</span><span>→</span></button>
+        <button class="starter-v2-option" data-value="Plusieurs services"><span>Plusieurs services</span><span>→</span></button>
       </div>
     </div>
-    <div class="starter-step" data-field="details">
+    <div class="starter-v2-step" data-field="details">
       <h3>Parlez-nous de votre projet.</h3>
-      <div class="starter-field"><textarea name="details" placeholder="Décrivez votre projet en quelques mots..."></textarea></div>
-      <div class="starter-nav"><span></span><button class="btn-outline" data-next>Continuer</button></div>
+      <div class="starter-v2-field"><textarea name="details" placeholder="Décrivez votre projet en quelques mots..."></textarea></div>
+      <div class="starter-v2-nav"><span></span><button class="btn-ghost" data-next>Continuer</button></div>
     </div>
-    <div class="starter-step" data-field="objectif">
-      <h3>Quel est votre objectif principal ?</h3>
-      <div class="starter-options">
-        <button class="starter-option" data-value="Lancer une nouvelle marque"><span>Lancer une nouvelle marque</span><span class="arrow">→</span></button>
-        <button class="starter-option" data-value="Moderniser mon image"><span>Moderniser mon image actuelle</span><span class="arrow">→</span></button>
-        <button class="starter-option" data-value="Augmenter ma visibilité"><span>Augmenter ma visibilité</span><span class="arrow">→</span></button>
-        <button class="starter-option" data-value="Structurer mon entreprise"><span>Structurer mon entreprise</span><span class="arrow">→</span></button>
-      </div>
-    </div>
-    <div class="starter-step" data-field="delai">
+    <div class="starter-v2-step" data-field="delai">
       <h3>Quand souhaitez-vous commencer ?</h3>
-      <div class="starter-options">
-        <button class="starter-option" data-value="Le plus tôt possible"><span>Le plus tôt possible</span><span class="arrow">→</span></button>
-        <button class="starter-option" data-value="Dans le mois"><span>Dans le mois</span><span class="arrow">→</span></button>
-        <button class="starter-option" data-value="Dans les 3 mois"><span>Dans les 3 mois</span><span class="arrow">→</span></button>
-        <button class="starter-option" data-value="J'explore encore"><span>J'explore encore mes options</span><span class="arrow">→</span></button>
+      <div class="starter-v2-options">
+        <button class="starter-v2-option" data-value="Le plus tôt possible"><span>Le plus tôt possible</span><span>→</span></button>
+        <button class="starter-v2-option" data-value="Dans le mois"><span>Dans le mois</span><span>→</span></button>
+        <button class="starter-v2-option" data-value="Dans les 3 mois"><span>Dans les 3 mois</span><span>→</span></button>
+        <button class="starter-v2-option" data-value="J'explore encore"><span>J'explore encore mes options</span><span>→</span></button>
       </div>
     </div>
-    <div class="starter-step" data-field="contact">
+    <div class="starter-v2-step" data-field="contact">
       <h3>Vos coordonnées.</h3>
-      <div class="starter-field"><label>Nom</label><input type="text" name="nom"></div>
-      <div class="starter-field"><label>Entreprise</label><input type="text" name="entreprise"></div>
-      <div class="starter-field"><label>Courriel</label><input type="email" name="email"></div>
-      <div class="starter-field"><label>Téléphone</label><input type="tel" name="telephone"></div>
-      <div class="starter-nav"><button class="starter-back" data-back>← Retour</button><button class="btn" data-submit><span>Envoyer</span></button></div>
+      <div class="starter-v2-field"><label>Nom</label><input type="text" name="nom"></div>
+      <div class="starter-v2-field"><label>Entreprise</label><input type="text" name="entreprise"></div>
+      <div class="starter-v2-field"><label>Courriel</label><input type="email" name="email"></div>
+      <div class="starter-v2-field"><label>Téléphone</label><input type="tel" name="telephone"></div>
+      <div class="starter-v2-nav"><button class="starter-v2-back" data-back>← Retour</button><button class="btn-lime" data-submit><span>Envoyer</span></button></div>
     </div>
-    <div class="starter-step" data-field="confirmation">
-      <div class="starter-confirm">
-        <div class="glyph"></div>
+    <div class="starter-v2-step" data-field="confirmation">
+      <div class="starter-v2-confirm">
         <h3>Votre idée commence ici.</h3>
         <p class="lede" style="margin:0 auto">Merci ! Nous avons bien reçu votre demande et vous répondrons très rapidement.</p>
       </div>
@@ -344,9 +303,6 @@
   </div>
 </div>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-<script src="https://unpkg.com/lenis/dist/lenis.min.js"></script>
-<script src="/app.js"></script>
+<script src="/app-v2.js"></script>
 </body>
 </html>
