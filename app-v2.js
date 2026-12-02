@@ -107,6 +107,9 @@ function initStarterV2(){
         const res = await submitToNetlifyV2('devis', answers);
         if (!res.ok) throw new Error('Netlify Forms error');
         trackEventV2('form_submit', answers);
+        if (typeof gaEvent === 'function') {
+          gaEvent('generate_lead', { form_name: 'devis', service: answers.service || '', delai: answers.delai || '' });
+        }
         goTo(steps.length - 1);
       } catch (err) {
         showToastV2("Erreur d'envoi — réessayez ou écrivez-nous à info@kreovya.com");
@@ -138,6 +141,7 @@ function initContactFormV2(){
       confirmMsg.textContent = 'Merci ! Votre message a bien été envoyé — nous vous répondrons rapidement.';
       form.insertAdjacentElement('afterend', confirmMsg);
       trackEventV2('form_submit', { form: 'contact' });
+      if (typeof gaEvent === 'function') gaEvent('generate_lead', { form_name: 'contact' });
     } catch (err) {
       showToastV2("Erreur d'envoi — réessayez ou écrivez-nous à info@kreovya.com");
       if (submitBtn) { submitBtn.disabled = false; submitBtn.innerHTML = originalLabel; }

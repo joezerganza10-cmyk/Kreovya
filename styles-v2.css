@@ -364,6 +364,21 @@ button{font-family:inherit;cursor:pointer;background:none;border:none;color:inhe
 .starter-v2.standalone-v2 .starter-v2-backdrop{display:none}
 .starter-v2.standalone-v2 .starter-v2-panel{width:100%;max-width:640px;margin:0 auto}
 
+/* ---------------- Bandeau de consentement aux cookies ---------------- */
+.cookie-banner-v2{
+  position:fixed;left:20px;right:20px;bottom:20px;z-index:300;
+  max-width:720px;margin:0 auto;
+  background:var(--bg-nuit);border:1px solid var(--ligne);border-radius:var(--radius);
+  padding:22px 26px;display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between;
+  box-shadow:0 30px 60px -20px rgba(0,0,0,.6);
+  transform:translateY(140%);opacity:0;transition:transform .4s var(--ease),opacity .4s var(--ease);
+}
+.cookie-banner-v2.is-open{transform:translateY(0);opacity:1}
+.cookie-banner-v2-text p{font-size:13.5px;color:var(--text-2);max-width:48ch}
+.cookie-banner-v2-actions{display:flex;gap:10px;flex-wrap:wrap}
+.cookie-banner-v2-actions .btn-ghost,.cookie-banner-v2-actions .btn-lime{padding:11px 20px;font-size:12.5px}
+@media (max-width:560px){.cookie-banner-v2{left:12px;right:12px;bottom:12px;padding:18px}}
+
 /* ---------------- Page 404 ---------------- */
 .nf-v2{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px;background:var(--bg-noir)}
 .nf-v2 .brand-v2{font-size:24px;margin-bottom:40px}
